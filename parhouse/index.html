@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Пар House — баня и VIP-кабинки в Алматы · онлайн-бронь</title>
+<meta name="description" content="Демо: онлайн-бронь VIP-кабинок Пар House. Свободное время по часам, предоплата, бронь сразу в WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120d0a;--bg2:#1c1410;--card:#231915;--line:#3a2a20;--amber:#f0a65a;--amber2:#ffcf8f;--cream:#f5ebdd;--mute:#b5a493;--green:#25d366;--busy:#2b211b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:Manrope,system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.serif{font-family:'Cormorant Garamond',serif}
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:linear-gradient(#120d0aee,#120d0a00)}
+.logo{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:700;letter-spacing:.5px}
+.logo b{color:var(--amber)}
+.nav-cta{background:var(--amber);color:#1a0f07;font-weight:800;font-size:14px;padding:10px 16px;border-radius:999px;box-shadow:0 6px 24px #f0a65a55}
+/* HERO */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 56px;overflow:hidden;
+ background:radial-gradient(60% 45% at 70% 30%,#f0a65a40,transparent 70%),radial-gradient(50% 40% at 15% 85%,#8a3d1a55,transparent 70%),
+ repeating-linear-gradient(90deg,#2a1c14 0 46px,#241812 46px 48px,#2e1f16 48px 94px,#231711 94px 96px);}
+.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,#120d0a55 0%,#120d0a10 35%,#120d0aee 82%,var(--bg) 100%)}
+.lamp{position:absolute;top:0;left:68%;width:2px;height:140px;background:#5a4030}
+.lamp:after{content:'';position:absolute;left:-22px;top:136px;width:46px;height:30px;border-radius:50% 50% 8px 8px;background:radial-gradient(circle at 50% 90%,#fff3d6,#f0a65a 45%,#7a3e14 90%);box-shadow:0 0 90px 40px #f0a65a55,0 0 220px 90px #f0a65a22}
+.steam{position:absolute;bottom:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#ffffff2e,#ffffff00 65%);filter:blur(18px);animation:rise 9s linear infinite;opacity:0}
+.steam.s2{left:40%;animation-delay:3s;width:280px;height:280px}.steam.s3{left:70%;animation-delay:6s}.steam.s1{left:5%}
+@keyframes rise{0%{transform:translateY(0) scale(.7);opacity:0}20%{opacity:.9}100%{transform:translateY(-110vh) scale(1.6);opacity:0}}
+.hero-in{position:relative;z-index:2}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;color:var(--amber2);background:#f0a65a1c;border:1px solid #f0a65a44;padding:6px 12px;border-radius:999px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
+h1{font-family:'Cormorant Garamond',serif;font-weight:700;font-size:clamp(52px,12vw,112px);line-height:.92;margin:18px 0 14px;letter-spacing:-1px}
+h1 em{font-style:italic;color:var(--amber);text-shadow:0 0 40px #f0a65a66}
+.lead{font-size:17px;color:#e6d6c3;max-width:520px}
+.hero-btns{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:800;padding:16px 22px;border-radius:16px;font-size:16px;text-decoration:none}
+.btn-a{background:linear-gradient(135deg,var(--amber2),var(--amber));color:#1a0f07;box-shadow:0 10px 30px #f0a65a55}
+.btn-g{border:1px solid #ffffff2a;color:var(--cream);background:#ffffff08}
+.stats{display:flex;gap:26px;margin-top:30px}
+.stats div b{display:block;font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--amber2);line-height:1}
+.stats div span{font-size:12px;color:var(--mute)}
+/* SECTIONS */
+section{padding:72px 0}
+.kicker{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--amber);font-weight:800}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(38px,7vw,58px);line-height:1;margin:10px 0 26px}
+/* CABINS */
+.cabins{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.cab{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.ph{height:170px;position:relative;overflow:hidden}
+.ph:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,#231915)}
+.ph1{background:radial-gradient(40% 50% at 75% 25%,#ffcf8f88,transparent 70%),repeating-linear-gradient(0deg,#5b3a24 0 18px,#4a2e1c 18px 20px)}
+.ph2{background:radial-gradient(45% 55% at 25% 30%,#ffd9a066,transparent 70%),repeating-linear-gradient(0deg,#6b4a2e 0 22px,#553a22 22px 24px)}
+.ph3{background:radial-gradient(40% 50% at 60% 20%,#9fd3ff55,transparent 70%),linear-gradient(160deg,#20323a,#152126)}
+.ph .bench{position:absolute;left:10%;right:10%;bottom:34px;height:16px;border-radius:4px;background:#8a5a34;box-shadow:0 -40px 0 -4px #7a4e2c}
+.ph3 .bench{background:#3c6a78;box-shadow:none;height:40px;border-radius:40px 40px 6px 6px}
+.cab-b{padding:16px 18px 20px}
+.cab h3{font-size:19px;font-weight:800}
+.cab p{font-size:14px;color:var(--mute);margin:4px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;background:#ffffff0c;border:1px solid #ffffff14}
+.price{margin-top:14px;font-weight:800;color:var(--amber2)}
+/* BOOKING */
+#book{background:radial-gradient(70% 50% at 50% 0%,#f0a65a1f,transparent 70%),var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:22px;box-shadow:0 30px 80px #00000066;max-width:640px}
+.step{margin-bottom:22px}
+.step-h{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;margin-bottom:12px}
+.step-h i{font-style:normal;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--amber);color:#1a0f07;font-size:13px}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.opt{padding:12px 8px;border-radius:14px;border:1px solid var(--line);background:#ffffff06;text-align:center;font-weight:700;font-size:14px;transition:.2s}
+.opt small{display:block;font-weight:500;font-size:11px;color:var(--mute);margin-top:2px}
+.opt.on{border-color:var(--amber);background:#f0a65a22;box-shadow:0 0 0 3px #f0a65a2a;color:var(--amber2)}
+.days{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.day{flex:0 0 62px;padding:10px 0;border-radius:14px;border:1px solid var(--line);text-align:center;background:#ffffff06;transition:.2s}
+.day small{display:block;font-size:11px;color:var(--mute)}.day b{font-size:19px}
+.day.on{border-color:var(--amber);background:#f0a65a22;color:var(--amber2)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.slot{padding:11px 0;border-radius:12px;border:1px solid var(--line);font-weight:700;font-size:14px;background:#ffffff06;transition:.2s}
+.slot.busy{background:var(--busy);color:#6d5a4c;text-decoration:line-through;cursor:not-allowed;border-color:transparent}
+.slot.on{background:var(--amber);color:#1a0f07;border-color:var(--amber)}
+.slot.in{background:#f0a65a33;border-color:#f0a65a88;color:var(--amber2)}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--mute);margin-top:10px}
+.legend span:before{content:'';display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:#ffffff14;border:1px solid var(--line)}
+.legend .lb:before{background:var(--busy)}.legend .lo:before{background:var(--amber)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cnt{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line);border-radius:14px;padding:6px;background:#ffffff06}
+.cnt button{width:40px;height:40px;border-radius:10px;background:#ffffff10;font-size:20px;font-weight:700}
+.cnt b{font-size:17px}
+.lbl{font-size:12px;color:var(--mute);margin-bottom:6px;font-weight:600}
+input.in{width:100%;padding:14px;border-radius:14px;border:1px solid var(--line);background:#ffffff06;color:var(--cream);font:inherit;font-size:15px;outline:none}
+input.in:focus{border-color:var(--amber)}
+.sum{margin-top:8px;border-radius:18px;padding:16px;background:#120d0a;border:1px dashed #f0a65a55}
+.sum-r{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);margin:3px 0}
+.sum-r b{color:var(--cream)}
+.sum-t{display:flex;justify-content:space-between;align-items:baseline;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.sum-t b{font-size:24px;color:var(--amber2)}
+.pay{width:100%;margin-top:16px;padding:18px;border-radius:16px;background:linear-gradient(135deg,var(--amber2),var(--amber));color:#1a0f07;font-weight:800;font-size:17px;box-shadow:0 12px 34px #f0a65a55;transition:.2s}
+.pay:disabled{opacity:.35;box-shadow:none;cursor:not-allowed}
+.note{font-size:12px;color:var(--mute);text-align:center;margin-top:10px}
+/* DONE overlay */
+.ov{position:fixed;inset:0;z-index:100;background:#0b0806e6;backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:18px}
+.ov.show{display:flex}
+.done{width:100%;max-width:420px;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:24px;animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+.ok{width:64px;height:64px;border-radius:50%;background:var(--green);display:grid;place-items:center;margin:0 auto 12px;box-shadow:0 0 40px #25d36666}
+.ok svg{width:34px;height:34px}
+.done h3{text-align:center;font-size:22px}
+.done .d{text-align:center;color:var(--mute);font-size:14px;margin:4px 0 16px}
+.wa{border-radius:18px;overflow:hidden;border:1px solid #ffffff12}
+.wa-h{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#1f2c33;font-size:14px;font-weight:700}
+.wa-h i{width:30px;height:30px;border-radius:50%;background:var(--amber);display:grid;place-items:center;font-style:normal;color:#1a0f07;font-size:13px}
+.wa-h small{display:block;font-weight:500;color:#8fa3ad;font-size:11px}
+.wa-b{padding:14px 12px;background:#0b141a}
+.msg{background:#202c33;border-radius:4px 14px 14px 14px;padding:10px 12px;font-size:13.5px;line-height:1.45;max-width:92%;opacity:0;transform:translateY(8px);transition:.4s}
+.msg.in{opacity:1;transform:none}
+.msg .t{display:block;text-align:right;font-size:10px;color:#8fa3ad;margin-top:4px}
+.wa-btns{display:flex;gap:6px;margin-top:8px;opacity:0;transition:.4s .3s}
+.wa-btns.in{opacity:1}
+.wa-btns span{flex:1;text-align:center;font-size:12.5px;font-weight:700;color:#53bdeb;background:#202c33;border-radius:10px;padding:8px}
+.close{display:block;margin:16px auto 0;font-weight:700;color:var(--mute);font-size:14px}
+/* SERVICES / CONTACT */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.s{padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.s b{display:block;font-size:26px;margin-bottom:6px}.s h4{font-size:15px}.s p{font-size:13px;color:var(--mute)}
+.contact{display:grid;gap:12px}
+.c{display:flex;align-items:center;gap:14px;padding:16px;border-radius:18px;background:var(--card);border:1px solid var(--line);font-weight:700}
+.c span{font-size:22px}.c small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+footer{padding:30px 0 40px;text-align:center;color:#7d6c5e;font-size:12px}
+.float-wa{position:fixed;right:16px;bottom:16px;z-index:40;width:56px;height:56px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 8px 24px #25d36655}
+.float-wa svg{width:30px;height:30px}
+@media(min-width:900px){.bk-grid{display:grid;grid-template-columns:1fr 640px;gap:48px;align-items:start}}
+</style>
+</head>
+<body>
+<nav><div class="logo">Пар <b>House</b></div><a class="nav-cta" href="#book">Забронировать</a></nav>
+
+<header class="hero">
+  <div class="lamp"></div>
+  <div class="steam s1"></div><div class="steam s2"></div><div class="steam s3"></div>
+  <div class="wrap hero-in">
+    <span class="tag"><i></i>Сегодня есть свободные кабинки</span>
+    <h1 class="serif">Настоящий <em>пар</em><br>в центре Алматы</h1>
+    <p class="lead">Баня, VIP-кабинки, массаж и спа на Байтурсынова, 27А. Выберите кабинку и свободное время, бронь займёт 30 секунд.</p>
+    <div class="hero-btns">
+      <a class="btn btn-a" href="#book" id="heroBook">Выбрать время →</a>
+      <a class="btn btn-g" href="#cabins">Кабинки и цены</a>
+    </div>
+    <div class="stats">
+      <div><b>5.0</b><span>рейтинг на Картах</span></div>
+      <div><b>508</b><span>отзывов гостей</span></div>
+      <div><b>24/7</b><span>онлайн-бронь</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="cabins">
+  <div class="wrap">
+    <div class="kicker">VIP-кабинки</div>
+    <h2 class="serif">Своя парная только для вас</h2>
+    <div class="cabins">
+      <div class="cab"><div class="ph ph1"><div class="bench"></div></div><div class="cab-b"><h3>Кабинка «Кедр»</h3><p>Русская парная на дровах, комната отдыха</p><div class="chips"><span class="chip">до 4 гостей</span><span class="chip">веники</span><span class="chip">чайная</span></div><div class="price">от 12 000 ₸ / час</div></div></div>
+      <div class="cab"><div class="ph ph2"><div class="bench"></div></div><div class="cab-b"><h3>Кабинка «Липа»</h3><p>Финская сауна, купель, караоке</p><div class="chips"><span class="chip">до 6 гостей</span><span class="chip">купель</span><span class="chip">караоке</span></div><div class="price">от 15 000 ₸ / час</div></div></div>
+      <div class="cab"><div class="ph ph3"><div class="bench"></div></div><div class="cab-b"><h3>VIP «Хаммам»</h3><p>Турецкий хаммам, бассейн, кинозал</p><div class="chips"><span class="chip">до 8 гостей</span><span class="chip">бассейн</span><span class="chip">кинозал</span></div><div class="price">от 20 000 ₸ / час</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="book">
+  <div class="wrap bk-grid">
+    <div>
+      <div class="kicker">Онлайн-бронь</div>
+      <h2 class="serif">Свободное время видно сразу</h2>
+      <p class="lead" style="margin-bottom:26px">Без звонков и переписки: выбрали кабинку, день и часы, внесли предоплату. Бронь моментально приходит администратору в WhatsApp.</p>
+    </div>
+    <div class="panel" id="panel">
+      <div class="step">
+        <div class="step-h"><i>1</i>Кабинка</div>
+        <div class="seg" id="cabSeg">
+          <button class="opt" data-cab="0">Кедр<small>12 000 ₸/ч</small></button>
+          <button class="opt" data-cab="1">Липа<small>15 000 ₸/ч</small></button>
+          <button class="opt" data-cab="2">Хаммам<small>20 000 ₸/ч</small></button>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-h"><i>2</i>День</div>
+        <div class="days" id="days"></div>
+      </div>
+      <div class="step">
+        <div class="step-h"><i>3</i>Время и длительность</div>
+        <div class="seg" id="durSeg" style="margin-bottom:10px">
+          <button class="opt" data-dur="2">2 часа</button>
+          <button class="opt" data-dur="3">3 часа</button>
+          <button class="opt" data-dur="4">4 часа</button>
+        </div>
+        <div class="slots" id="slots"></div>
+        <div class="legend"><span>свободно</span><span class="lb">занято</span><span class="lo">ваше время</span></div>
+      </div>
+      <div class="step">
+        <div class="step-h"><i>4</i>Гости и контакты</div>
+        <div class="row2" style="margin-bottom:10px">
+          <div><div class="lbl">Гостей</div><div class="cnt"><button id="gm">−</button><b id="gn">4</b><button id="gp">+</button></div></div>
+          <div><div class="lbl">Имя</div><input class="in" id="name" placeholder="Ваше имя"></div>
+        </div>
+        <div class="lbl">Телефон / WhatsApp</div>
+        <input class="in" id="phone" placeholder="+7 7__ ___ __ __" inputmode="tel">
+      </div>
+      <div class="sum">
+        <div class="sum-r"><span>Кабинка</span><b id="sCab">—</b></div>
+        <div class="sum-r"><span>Когда</span><b id="sWhen">—</b></div>
+        <div class="sum-r"><span>Гостей</span><b id="sG">4</b></div>
+        <div class="sum-t"><span>Итого</span><b id="sTot">0 ₸</b></div>
+        <div class="sum-r"><span>Предоплата 30%</span><b id="sPre">0 ₸</b></div>
+      </div>
+      <button class="pay" id="pay" disabled>Внести предоплату</button>
+      <div class="note">Kaspi / карта · остаток на месте · бесплатная отмена за 12 часов</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Ещё у нас</div>
+    <h2 class="serif">Массаж и спа</h2>
+    <div class="svc">
+      <div class="s"><b>💆</b><h4>Массаж</h4><p>классический, спортивный, релакс</p></div>
+      <div class="s"><b>🌿</b><h4>Парение</h4><p>пармейстер с вениками</p></div>
+      <div class="s"><b>🧖</b><h4>Спа-программы</h4><p>пилинг, обёртывания</p></div>
+      <div class="s"><b>🎁</b><h4>Сертификаты</h4><p>онлайн, в подарок</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="kicker">Контакты</div>
+    <h2 class="serif">Ждём вас</h2>
+    <div class="contact">
+      <div class="c"><span>📍</span><div>ул. Байтурсынова, 27А<small>Алматы</small></div></div>
+      <div class="c"><span>💬</span><div>WhatsApp<small>ответим за пару минут</small></div></div>
+      <div class="c"><span>📸</span><div>@parhouse_almaty<small>Instagram · TikTok</small></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>Демо-пример онлайн-брони для Пар House · цены и время условные</footer>
+
+<a class="float-wa" href="#book" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.2z"/></svg></a>
+
+<div class="ov" id="ov">
+  <div class="done">
+    <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h3>Кабинка забронирована!</h3>
+    <div class="d" id="dTxt"></div>
+    <div class="lbl" style="text-align:center">👀 А вот что в эту секунду видит администратор:</div>
+    <div class="wa">
+      <div class="wa-h"><i>П</i><div>Пар House · брони<small>WhatsApp</small></div></div>
+      <div class="wa-b">
+        <div class="msg" id="waMsg"></div>
+        <div class="wa-btns" id="waBtns"><span>✅ Подтвердить</span><span>💬 Написать гостю</span></div>
+      </div>
+    </div>
+    <button class="close" id="closeOv">Закрыть</button>
+  </div>
+</div>
+
+<script>
+const CABS=[{n:'Кедр',p:12000},{n:'Липа',p:15000},{n:'Хаммам',p:20000}];
+const HOURS=[10,12,14,16,18,20,22,24];
+const WD=['вс','пн','вт','ср','чт','пт','сб'];
+const MON=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+const st={cab:null,day:0,dur:null,start:null,g:4};
+const $=s=>document.querySelector(s);
+const fmt=n=>n.toLocaleString('ru-RU').replace(/,/g,' ')+' ₸';
+const today=new Date();
+const dayDate=i=>{const d=new Date(today);d.setDate(d.getDate()+i);return d};
+// псевдо-занятость: стабильная для кабинки и дня
+function busy(c,d,h){const x=Math.sin((c+1)*31+(d+1)*17+h*7)*10000;return (x-Math.floor(x))<0.38}
+function renderDays(){const w=$('#days');w.innerHTML='';for(let i=0;i<10;i++){const d=dayDate(i);const b=document.createElement('button');b.className='day'+(i===st.day?' on':'');b.dataset.day=i;b.innerHTML=`<small>${i===0?'сегодня':i===1?'завтра':WD[d.getDay()]}</small><b>${d.getDate()}</b>`;b.onclick=()=>{st.day=i;st.start=null;renderDays();renderSlots();sum()};w.appendChild(b)}}
+function renderSlots(){const w=$('#slots');w.innerHTML='';const span=(st.dur||2)/2;HOURS.forEach((h,i)=>{const b=document.createElement('button');const isB=st.cab!==null&&busy(st.cab,st.day,h);b.className='slot'+(isB?' busy':'');b.textContent=(h%24<10?'0':'')+(h%24)+':00';b.dataset.h=h;
+ if(st.start!==null){const si=HOURS.indexOf(st.start);if(i===si)b.classList.add('on');else if(i>si&&i<si+span)b.classList.add('in')}
+ b.onclick=()=>{if(isB)return;for(let k=0;k<span;k++){const hh=HOURS[i+k];if(hh===undefined||(st.cab!==null&&busy(st.cab,st.day,hh)))return}st.start=h;renderSlots();sum()};w.appendChild(b)})}
+function seg(id,key,attr){document.querySelectorAll(id+' .opt').forEach(b=>{b.onclick=()=>{st[key]=+b.dataset[attr];if(key!=='dur'||true){}document.querySelectorAll(id+' .opt').forEach(x=>x.classList.toggle('on',x===b));if(key==='cab'||key==='dur')st.start=null;renderSlots();sum()}})}
+function sum(){const c=st.cab!==null?CABS[st.cab]:null;$('#sCab').textContent=c?c.n:'—';
+ const d=dayDate(st.day);const e=st.start!==null&&st.dur?((st.start+st.dur)%24):null;
+ $('#sWhen').textContent=st.start!==null?`${d.getDate()} ${MON[d.getMonth()]}, ${String(st.start%24).padStart(2,'0')}:00–${String(e).padStart(2,'0')}:00`:'—';
+ $('#sG').textContent=st.g;const tot=c&&st.dur?c.p*st.dur:0;$('#sTot').textContent=fmt(tot);$('#sPre').textContent=fmt(Math.round(tot*.3));
+ const ok=c&&st.dur&&st.start!==null&&$('#name').value.trim()&&$('#phone').value.trim().length>6;const p=$('#pay');p.disabled=!ok;p.textContent=ok?`Внести предоплату ${fmt(Math.round(tot*.3))}`:'Внести предоплату'}
+$('#gm').onclick=()=>{st.g=Math.max(1,st.g-1);$('#gn').textContent=st.g;sum()};
+$('#gp').onclick=()=>{st.g=Math.min(10,st.g+1);$('#gn').textContent=st.g;sum()};
+$('#name').oninput=sum;$('#phone').oninput=sum;
+seg('#cabSeg','cab','cab');seg('#durSeg','dur','dur');renderDays();renderSlots();sum();
+$('#pay').onclick=()=>{const c=CABS[st.cab],d=dayDate(st.day),tot=c.p*st.dur,pre=Math.round(tot*.3);
+ const when=`${d.getDate()} ${MON[d.getMonth()]}, ${String(st.start%24).padStart(2,'0')}:00–${String((st.start+st.dur)%24).padStart(2,'0')}:00`;
+ $('#dTxt').textContent=`${c.n} · ${when} · ${st.g} гостей`;
+ const ph=$('#phone').value.trim();const masked=ph.slice(0,5)+' ••• •• '+ph.slice(-2);
+ const now=new Date();
+ $('#waMsg').innerHTML=`🔔 <b>Новая бронь с сайта</b><br>Кабинка «${c.n}»<br>${when}<br>${st.g} гостей · ${$('#name').value.trim()} · ${masked}<br>Предоплата ${fmt(pre)} ✅ оплачено<br><i style="color:#8fa3ad">время в расписании занято автоматически</i><span class="t">${String(now.getHours()).padStart(2,'0')}:${String(now.getMinutes()).padStart(2,'0')}</span>`;
+ $('#waMsg').classList.remove('in');$('#waBtns').classList.remove('in');$('#ov').classList.add('show');
+ setTimeout(()=>$('#waMsg').classList.add('in'),900);setTimeout(()=>$('#waBtns').classList.add('in'),1200)};
+$('#closeOv').onclick=()=>$('#ov').classList.remove('show');
+</script>
+</body>
+</html>
