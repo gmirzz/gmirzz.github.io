@@ -58,7 +58,21 @@ nav .btn{padding:11px 20px;font-size:15px}
 .arch{position:absolute;inset:0 30px 0 60px;border-radius:260px 260px 28px 28px;background:
   radial-gradient(120% 80% at 70% 15%,#fff 0,rgba(255,255,255,0) 45%),
   linear-gradient(170deg,#d9cbfa 0%,#a88ee8 48%,#6a4cc0 100%);overflow:hidden;box-shadow:0 40px 80px -30px rgba(75,47,134,.55)}
-.arch:after{content:"";position:absolute;left:-20%;right:-20%;bottom:-6%;height:42%;background:radial-gradient(60% 70% at 50% 100%,rgba(42,33,64,.35),transparent 70%)}
+.arch:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(106,76,192,0) 45%,rgba(75,47,134,.55) 100%),linear-gradient(160deg,rgba(217,203,250,.25),rgba(106,76,192,.15))}
+.arch{background:url(img/red.jpg) 40% center/cover no-repeat!important}
+.arch .sun,.arch .sprig,.arch .bottle{display:none}
+.arch img{display:none}
+/* GALLERY */
+.gal{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:260px 260px;gap:14px}
+.gal figure{position:relative;border-radius:24px;overflow:hidden;margin:0;background-size:cover;background-position:center;box-shadow:0 30px 60px -40px rgba(42,33,64,.6);transition:transform .5s}
+.gal figure:hover{transform:translateY(-4px)}
+.gal figure.tall{grid-row:span 2}
+.gal figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);backdrop-filter:blur(6px);border-radius:12px;padding:8px 12px;font-size:13px;font-weight:600;color:var(--plum)}
+.gal figcaption small{display:block;font-weight:500;color:var(--mute);font-size:12px}
+.band{margin-top:14px;height:180px;border-radius:24px;background:url(img/field.jpg) center 60%/cover;position:relative;overflow:hidden;display:grid;place-items:center}
+.band:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(42,33,64,.75),rgba(75,47,134,.35))}
+.band p{position:relative;color:#fff;font:italic 500 clamp(22px,3.4vw,36px) "Playfair Display",serif;text-align:center;padding:0 20px}
+@media(max-width:860px){.gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px}.gal figure.tall{grid-row:span 1;grid-column:span 2}}
 .sun{position:absolute;width:210px;height:210px;border-radius:50%;left:50%;top:70px;transform:translateX(-50%);background:radial-gradient(circle at 40% 35%,#fff7e6,#f3d9a6 55%,rgba(243,217,166,0) 72%);filter:blur(.5px);opacity:.9}
 .bottle{position:absolute;left:50%;bottom:58px;transform:translateX(-58%);width:170px;filter:drop-shadow(0 30px 30px rgba(42,33,64,.45))}
 .sprig{position:absolute;width:120px;bottom:40px}
@@ -253,6 +267,18 @@ footer a{color:var(--plum);font-weight:600}
   <div class="plist" id="plist"></div>
 </div></section>
 
+<section id="works" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><div class="eyebrow">Работы</div><h2>Так выглядит маникюр через 3 недели</h2></div><p>Фото без фильтров — сделаны в студии при дневном свете. Хотите так же — покажите мастеру фото, цену скажем сразу.</p></div>
+  <div class="gal">
+    <figure class="tall" style="background-image:url(img/salon_c.jpg)"><figcaption>Наш зал<small>3 места, у окна, кофе и плед</small></figcaption></figure>
+    <figure style="background-image:url(img/red.jpg)"><figcaption>Классика: бордо<small>гель-лак · 2 000 ₽</small></figcaption></figure>
+    <figure style="background-image:url(img/almond.jpg)"><figcaption>Миндаль + омбре<small>укрепление · 2 600 ₽</small></figcaption></figure>
+    <figure style="background-image:url(img/design.jpg);background-position:center 30%"><figcaption>Минимал-дизайн<small>+300 ₽ к покрытию</small></figcaption></figure>
+    <figure style="background-image:url(img/apply_top.jpg)"><figcaption>Покрытие в 2 слоя<small>держится 3–4 недели</small></figcaption></figure>
+  </div>
+  <div class="band"><p>Пахнет лавандой, а не ацетоном</p></div>
+</div></section>
+
 <section id="masters" style="padding-top:0"><div class="wrap">
   <div class="head"><div><div class="eyebrow">Команда</div><h2>Мастера, к которым возвращаются</h2></div><p>Каждый мастер проходит обучение раз в полгода. Можно записаться к конкретному — или к любому свободному.</p></div>
   <div class="masters">
@@ -320,7 +346,7 @@ footer a{color:var(--plum);font-weight:600}
     <div class="pin">Лаванда · 4,9 ★</div></div>
 </div></section>
 
-<footer><div class="wrap"><span>© Лаванда · студия маникюра и бровей</span><span>Демо-сайт на вымышленном бренде. Сделано <a href="https://t.me/bigboymeow">@bigboymeow</a> — сайты и боты для бизнеса</span></div></footer>
+<footer><div class="wrap"><span>© Лаванда · студия маникюра и бровей</span><span>Демо-сайт на вымышленном бренде. Сделано <a href="https://t.me/bigboymeow">@bigboymeow</a> — сайты и боты для бизнеса</span></div><div class="wrap" style="font-size:11px;opacity:.7;margin-top:8px">Фото: Wikimedia Commons (Piroscacsaba, Jacek Halicki, Tails Wx, Bahnfrend, DavidivardiIL, Nunolupus), лицензии CC BY / CC BY-SA</div></footer>
 
 <script>
 const P = {

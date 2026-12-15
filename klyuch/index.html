@@ -163,6 +163,30 @@ footer a{color:var(--or);font-weight:600}
   .hero .trust .ic{width:30px;height:30px;font-size:15px}
   .res .price{font-size:28px;white-space:nowrap}
 }
+
+/* DARK PHOTO HERO */
+.hero.dark{background:#0b0d11 url(img/solder.jpg) right center/cover no-repeat;color:#fff;padding:70px 0 90px}
+.hero.dark:before{opacity:1;background:linear-gradient(90deg,#0b0d11 0%,#0b0d11f2 34%,#0b0d11b0 60%,#0b0d1166 100%),linear-gradient(180deg,#0b0d1100 70%,#0b0d11 100%);mask-image:none;-webkit-mask-image:none}
+.hero.dark:after{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0a 1px,transparent 1px),linear-gradient(90deg,#ffffff0a 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.hero.dark .wrap{z-index:1}
+.hero.dark .tag{background:#ffffff14;border:1px solid #ffffff22;backdrop-filter:blur(6px)}
+.hero.dark .lead{color:#c3c8d2}
+.hero.dark .trust div{background:#ffffff0d;border-color:#ffffff1c;color:#aab0bc;backdrop-filter:blur(8px)}
+.hero.dark .trust b{color:#fff}
+.hero.dark .trust .ic{background:#ff5a1f26}
+.hero.dark .btn-dark{background:var(--or);box-shadow:0 10px 24px -10px rgba(255,90,31,.8)}
+.hero.dark .btn-line{background:#ffffff0d;color:#fff;border-color:#ffffff33}
+.hero.dark h1{text-shadow:0 10px 40px #000a}
+.hero.dark .calc{color:var(--ink);box-shadow:0 50px 90px -30px #000,0 0 0 1px #ffffff22}
+/* WORKSHOP */
+.shop{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:14px}
+.shop figure{margin:0;position:relative;border-radius:22px;overflow:hidden;min-height:300px;background-size:cover;background-position:center}
+.shop figure:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,#0b0d11e6)}
+.shop figcaption{position:absolute;left:20px;right:20px;bottom:18px;color:#fff}
+.shop figcaption b{display:block;font:700 18px Unbounded,sans-serif;margin-bottom:4px}
+.shop figcaption span{font-size:14px;color:#c3c8d2}
+.shop .chipo{position:absolute;top:16px;left:16px;background:var(--or);color:#fff;font-size:12px;font-weight:700;padding:6px 10px;border-radius:8px}
+@media(max-width:860px){.shop{grid-template-columns:1fr}.hero.dark{background-position:70% center}}
 </style>
 </head>
 <body>
@@ -172,7 +196,7 @@ footer a{color:var(--or);font-weight:600}
   <div class="phone">+7 900 000-00-00<small>● открыто до 21:00</small></div>
 </div></nav>
 
-<header class="hero grid-bg" style="background-color:var(--bg)">
+<header class="hero dark">
   <div class="wrap">
     <div>
       <div class="tag">⚡ Ремонт <b>при вас за 30–60 минут</b></div>
@@ -212,6 +236,15 @@ footer a{color:var(--or);font-weight:600}
   </div>
 </div></section>
 
+<section style="padding-top:0"><div class="wrap">
+  <div class="hd"><div><div class="num">МАСТЕРСКАЯ</div><h2>Ремонтируем при вас — стол за стеклом</h2></div><p>Можно смотреть, как мастер меняет экран. Антистатика, микроскоп и паяльная станция — как в заводском сервисе.</p></div>
+  <div class="shop">
+    <figure style="background-image:url(img/hands.jpg)"><span class="chipo">30–60 минут</span><figcaption><b>Замена экрана</b><span>оригинальные дисплеи, проверка тачскрина при вас</span></figcaption></figure>
+    <figure style="background-image:url(img/phone.jpg)"><figcaption><b>Аккумулятор</b><span>новая батарея за 30 минут, гарантия 6 месяцев</span></figcaption></figure>
+    <figure style="background-image:url(img/laptop.jpg)"><figcaption><b>Ноутбуки</b><span>чистка, термопаста, ремонт после воды</span></figcaption></figure>
+  </div>
+</div></section>
+
 <section id="status" style="padding-top:0"><div class="wrap status">
   <div class="sbox"><div class="num">ОНЛАЙН-СТАТУС</div><h2>Где мой телефон?</h2><p>Введите номер заказа из квитанции — увидите, на каком этапе ремонт. Звонить и спрашивать «ну как там» больше не нужно.</p>
     <div class="sform"><input id="sid" value="1482" inputmode="numeric" placeholder="Номер заказа"><button class="btn btn-or" id="sgo">Проверить</button></div>
@@ -245,7 +278,7 @@ footer a{color:var(--or);font-weight:600}
   <div class="cta-band"><h3>Пришлите фото поломки — назовём цену за 5 минут</h3><a class="btn" style="background:#fff;color:var(--ink);align-self:flex-start" href="https://t.me/bigboymeow" target="_blank" rel="noopener">Написать в Telegram</a></div>
 </div></section>
 
-<footer><div class="wrap"><span>© Ключ · сервисный центр</span><span>Демо-сайт на вымышленном бренде. Сделано <a href="https://t.me/bigboymeow">@bigboymeow</a> — сайты и боты для бизнеса</span></div></footer>
+<footer><div class="wrap"><span>© Ключ · сервисный центр</span><span>Демо-сайт на вымышленном бренде. Сделано <a href="https://t.me/bigboymeow">@bigboymeow</a> — сайты и боты для бизнеса</span></div><div class="wrap" style="font-size:11px;opacity:.7;margin-top:8px">Фото: Wikimedia Commons (Redaktion NdW, Triskal, Aisart, Disk Depot Ltd., Ashley Pomeroy, Solutionservice21), лицензии CC BY / CC BY-SA</div></footer>
 
 <script>
 const DEV = {

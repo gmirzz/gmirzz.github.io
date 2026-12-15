@@ -1,0 +1,32 @@
+{
+ "hands": {
+  "artist": "Redaktion NdW",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Repair_Lab_(48115787881).jpg"
+ },
+ "phone": {
+  "artist": "Triskal",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:SHIFT6mq_Repair.jpg"
+ },
+ "solder": {
+  "artist": "Aisart",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Soldering_a_0805.jpg"
+ },
+ "ports": {
+  "artist": "Disk Depot Ltd.",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:USB_port_solder_points_on_laptop_motherboard.JPG"
+ },
+ "pcb": {
+  "artist": "Ashley Pomeroy",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Printed_Circuit_Board_9990.jpg"
+ },
+ "laptop": {
+  "artist": "Solutionservice21",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Laptop_picture.jpg"
+ }
+}

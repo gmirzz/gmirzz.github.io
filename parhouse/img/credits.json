@@ -1,0 +1,47 @@
+{
+ "hero": {
+  "artist": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sauna_of_the_spa_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg"
+ },
+ "kedr": {
+  "artist": "Olaf Tausch",
+  "lic": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NaturTherme_Templin_Sauna_07.jpg"
+ },
+ "lipa": {
+  "artist": "Arto J",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Finnish_Sauna_-_panoramio.jpg"
+ },
+ "hammam": {
+  "artist": "Amirpashaei",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ali_Gholi_Agha_hammam,_Isfahan,_Iran.jpg"
+ },
+ "steam": {
+  "artist": "Ville Kurki",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_Finnish_sauna_whisking_and_l%C3%B6yly.jpg"
+ },
+ "venik": {
+  "artist": "Ville Kurki",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Traditional_Finnish_sauna_whisking.jpg"
+ },
+ "stones": {
+  "artist": "Santeri Viinamäki",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sauna_stones_on_heater_20170625.jpg"
+ },
+ "veniki": {
+  "artist": "kallerna",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sauna_banner.jpg"
+ },
+ "fire": {
+  "artist": "Ximonic (Simo Räsänen)",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Wood_stove_of_smoke_sauna_of_Kuusij%C3%A4rvi,_Kuninkaanm%C3%A4ki,_Vantaa,_Finland,_2023_April_-_2.jpg"
+ }
+}
