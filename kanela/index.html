@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kanela — новогодний предзаказ тортов и десертов, Новороссийск</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#b3122a;--red2:#d81f3a;--deep:#5c0a16;--ink:#2b1216;--cream:#fbf5ee;--paper:#fff;--line:#eddcd3;--mut:#8b6f6a;--green:#2f5d3a;--gold:#c9a25a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;color:var(--ink);background:var(--cream);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.serif{font-family:'Cormorant Garamond',serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+/* полоска-лента как скатерть на их съёмке */
+.stripe{height:10px;background:repeating-linear-gradient(90deg,var(--red) 0 22px,#fff 22px 44px)}
+.top{background:var(--deep);color:#f6dcd6;font-size:12.5px;text-align:center;padding:8px 12px}
+.top b{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(251,245,238,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:'Cormorant Garamond',serif;font-size:31px;font-weight:600;font-style:italic;color:var(--red);letter-spacing:-.01em}
+.logo small{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin-top:3px}
+nav{display:none;gap:26px;font-size:14px;font-weight:600;color:#5b3e3a}
+.cartbtn{display:flex;align-items:center;gap:8px;background:var(--red);color:#fff;border-radius:40px;padding:9px 15px 9px 13px;font-weight:700;font-size:14px;box-shadow:0 6px 18px -6px rgba(179,18,42,.6)}
+.cartbtn i{font-style:normal;background:#fff;color:var(--red);border-radius:20px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+/* герой */
+.hero{position:relative;margin:14px 0 0;border-radius:26px;overflow:hidden;min-height:540px;color:#fff;display:flex;align-items:flex-end;background:#3a0710 url(img/table2.jpg) center 35%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(40,4,10,.05) 20%,rgba(40,4,10,.55) 55%,rgba(40,4,10,.92))}
+.hero .in{position:relative;padding:26px 22px 24px;width:100%}
+.chip{display:inline-flex;gap:7px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);border-radius:30px;padding:6px 12px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.chip:before{content:"";width:7px;height:7px;border-radius:50%;background:#7ee08a;box-shadow:0 0 0 3px rgba(126,224,138,.3)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:46px;line-height:.98;margin:14px 0 10px;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:#ffd0d6}
+.hero p{font-size:15.5px;color:#f7e2de;max-width:440px}
+.hero .cta{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.b1{background:#fff;color:var(--red);font-weight:800;border-radius:14px;padding:14px 20px;font-size:15px}
+.b2{border:1.5px solid rgba(255,255,255,.6);color:#fff;font-weight:700;border-radius:14px;padding:13px 18px;font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.facts div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:10px 10px 9px}
+.facts b{display:block;font-size:19px;font-weight:800}
+.facts span{font-size:11.5px;color:#f3d6d1;line-height:1.25;display:block}
+/* как заказать */
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0 6px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:14px}
+.step i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fbe3e6;color:var(--red);font-weight:800;font-size:14px;margin-bottom:8px}
+.step b{display:block;font-size:14px}
+.step span{font-size:12.5px;color:var(--mut);line-height:1.35;display:block;margin-top:2px}
+/* каталог */
+.sec{margin:34px 0 0}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:14px}
+.sh h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:36px;line-height:1;letter-spacing:-.01em}
+.sh h2 em{color:var(--red);font-style:italic}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:14px;padding-bottom:2px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;border:1.5px solid var(--line);background:#fff;border-radius:30px;padding:8px 15px;font-weight:700;font-size:13.5px;color:#5b3e3a}
+.tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:var(--paper);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(92,10,22,.45)}
+.card .ph{position:relative;aspect-ratio:1/1.05;background:#eee center/cover}
+.tag{position:absolute;left:9px;top:9px;background:var(--red);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:20px;padding:4px 9px}
+.tag.g{background:var(--green)}
+.card .bd{padding:11px 12px 12px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:14.5px;font-weight:800;line-height:1.2}
+.card .ds{font-size:12px;color:var(--mut);margin:3px 0 10px;line-height:1.3}
+.card .ft{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.pr{font-weight:800;font-size:16px}
+.pr small{font-weight:600;font-size:11.5px;color:var(--mut)}
+.add{width:36px;height:36px;border-radius:12px;background:var(--red);color:#fff;font-size:22px;line-height:1;display:grid;place-items:center;font-weight:500}
+/* инфо-блоки */
+.duo{display:grid;gap:12px;margin-top:34px}
+.box{border-radius:22px;padding:22px;background:var(--paper);border:1px solid var(--line)}
+.box.red{background:var(--red);color:#fff;border:0;position:relative;overflow:hidden}
+.box.red:after{content:"";position:absolute;right:-40px;bottom:-40px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.08)}
+.box h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;line-height:1.05;margin-bottom:10px}
+.box ul{list-style:none;display:grid;gap:8px;font-size:14px}
+.box li{display:flex;gap:10px}
+.box li:before{content:"✦";color:var(--gold)}
+.box.red li:before{color:#ffd0d6}
+.rev{display:flex;align-items:center;gap:12px;margin-top:6px}
+.rev b{font-size:40px;font-weight:800;line-height:1}
+.stars{color:#f5b400;letter-spacing:2px;font-size:16px}
+footer{margin-top:34px;background:var(--deep);color:#f3d6d1;padding:26px 0 110px;font-size:13.5px}
+footer .wrap{display:grid;gap:14px}
+footer b{color:#fff}
+.demo{font-size:11.5px;opacity:.7}
+/* плавающая корзина (мобилка) */
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;background:var(--ink);color:#fff;border-radius:18px;padding:12px 14px 12px 16px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 16px 40px -10px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .3s}
+.bar.on{transform:none}
+.bar span{font-size:12.5px;color:#d9c4c0;display:block}
+.bar b{font-size:17px}
+.bar button{background:var(--red2);color:#fff;font-weight:800;border-radius:12px;padding:11px 16px;font-size:14px}
+/* шторка */
+.ov{position:fixed;inset:0;background:rgba(30,6,10,.55);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.ov.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--cream);border-radius:26px 26px 0 0;max-height:94vh;overflow:auto;transform:translateY(105%);transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.sheet.on{transform:none}
+.grab{width:42px;height:5px;border-radius:5px;background:#d9c5bd;margin:9px auto 0}
+.sp{position:relative;height:230px;background:#ddd center/cover;margin:10px 14px 0;border-radius:20px}
+.x{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);font-size:18px;display:grid;place-items:center}
+.sb{padding:14px 18px 20px}
+.sb h3{font-size:21px;font-weight:800;line-height:1.15}
+.sb .ds{color:var(--mut);font-size:13.5px;margin:4px 0 6px}
+.lbl{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:14px 0 8px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:9px 13px;font-weight:700;font-size:13.5px}
+.opt small{display:block;font-weight:600;font-size:11px;color:var(--mut)}
+.opt.on{border-color:var(--red);background:#fdeef0;color:var(--red)}
+.opt.on small{color:var(--red)}
+.inp{width:100%;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:12px 13px;font:inherit;font-size:14.5px;color:var(--ink);outline:none}
+.inp:focus{border-color:var(--red)}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:18px}
+.qty{display:flex;align-items:center;gap:4px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:4px}
+.qty button{width:34px;height:34px;border-radius:10px;font-size:19px;font-weight:700;background:var(--cream)}
+.qty b{min-width:26px;text-align:center}
+.go{flex:1;background:var(--red);color:#fff;font-weight:800;border-radius:14px;padding:14px 16px;font-size:15px;display:flex;justify-content:space-between}
+.hint{font-size:12px;color:var(--mut);margin-top:6px}
+/* корзина */
+.ci{display:flex;gap:11px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:9px;margin-bottom:8px}
+.ci .im{width:58px;height:58px;border-radius:12px;background:#eee center/cover;flex:none}
+.ci b{font-size:14px;display:block;line-height:1.2}
+.ci span{font-size:12px;color:var(--mut);display:block;line-height:1.3}
+.ci .p{margin-left:auto;font-weight:800;white-space:nowrap}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.day{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px 4px;text-align:center;font-weight:800;font-size:16px}
+.day small{display:block;font-size:10.5px;font-weight:700;color:var(--mut);text-transform:uppercase}
+.day.on{border-color:var(--red);background:var(--red);color:#fff}
+.day.on small{color:#ffd0d6}
+.day.off{opacity:.4;text-decoration:line-through}
+.sum{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:14px;font-size:14px}
+.sum div{display:flex;justify-content:space-between;padding:3px 0}
+.sum .t{border-top:1px dashed var(--line);margin-top:6px;padding-top:9px;font-weight:800;font-size:17px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+/* готово */
+.ok{text-align:center;padding:8px 6px 0}
+.ok .c{width:64px;height:64px;border-radius:50%;background:#e5f4e7;color:var(--green);font-size:32px;display:grid;place-items:center;margin:4px auto 10px}
+.ok h3{font-size:22px}
+.ok p{color:var(--mut);font-size:14px;margin-top:4px}
+.tgn{margin-top:16px;text-align:left;background:#17212b;border-radius:18px;padding:12px;color:#e8eef3}
+.tgn .hd{display:flex;align-items:center;gap:9px;font-size:12.5px;color:#8ea2b5;margin-bottom:8px}
+.tgn .av{width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:17px}
+.tgn .msg{background:#2b5278;border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:13px;line-height:1.45}
+.tgn .msg b{color:#fff}
+.tgn .bt{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.tgn .bt span{background:#24313d;border-radius:10px;padding:8px;text-align:center;font-size:12.5px;font-weight:700;color:#7fc1ff}
+@media(min-width:760px){
+  .wrap{padding:0 28px}
+  nav{display:flex}
+  .hero{min-height:600px;background-position:center 40%}
+  .hero .in{padding:48px 48px 40px;max-width:720px}
+  .hero h1{font-size:76px}
+  .hero p{font-size:17px}
+  .facts{max-width:520px}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .grid{grid-template-columns:repeat(3,1fr);gap:18px}
+  .card h3{font-size:16px}
+  .duo{grid-template-columns:1.2fr 1fr}
+  .sh h2{font-size:48px}
+  .sheet{left:50%;right:auto;width:460px;bottom:auto;top:50%;border-radius:26px;transform:translate(-50%,-46%) scale(.97);opacity:0;pointer-events:none;transition:all .25s}
+  .sheet.on{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}
+  .grab{display:none}
+}
+@media(min-width:760px){.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(40,4,10,.75),rgba(40,4,10,0) 65%)}.hero .in{z-index:1}}
+</style>
+</head>
+<body>
+<div class="top">🎄 Открыт <b>новогодний предзаказ</b> тортов, десертов и подарочных наборов</div>
+<header><div class="wrap">
+  <a class="logo" href="#"><b>Kanela</b><small>кондитерская · кофейня</small></a>
+  <nav><a href="#menu">Новогоднее меню</a><a href="#how">Как заказать</a><a href="#about">О нас</a><a href="#contacts">Контакты</a></nav>
+  <button class="cartbtn" onclick="openCart()">Корзина <i id="cc">0</i></button>
+</div></header>
+<div class="stripe"></div>
+
+<div class="wrap">
+  <section class="hero">
+    <div class="in">
+      <span class="chip">Предзаказ открыт</span>
+      <h1>Новогодняя<br>коллекция <em>Kanela</em></h1>
+      <p>Выберите торт или десерты, дату и время — и заберите заказ на Пальмовой, 4 к праздничному столу. Без переписки и ожидания ответа.</p>
+      <div class="cta"><a class="b1" href="#menu">Выбрать торт</a><a class="b2" href="#how">Как это работает</a></div>
+      <div class="facts">
+        <div><b>5,0 ★</b><span>рейтинг на Яндекс Картах</span></div>
+        <div><b>110+</b><span>отзывов гостей</span></div>
+        <div><b>2 мин</b><span>на оформление заказа</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="steps" id="how">
+    <div class="step"><i>1</i><b>Выберите десерт</b><span>Фото, состав и цена сразу видны</span></div>
+    <div class="step"><i>2</i><b>Вес и начинка</b><span>Цена пересчитывается сама</span></div>
+    <div class="step"><i>3</i><b>Дата и время</b><span>Занятые дни закрыты автоматически</span></div>
+    <div class="step"><i>4</i><b>Заявка у кондитера</b><span>Мгновенно в Telegram</span></div>
+  </div>
+
+  <section class="sec" id="menu">
+    <div class="sh"><h2>Новогоднее <em>меню</em></h2></div>
+    <div class="tabs">
+      <button class="tab on">Все</button><button class="tab">Торты</button><button class="tab">Муссовые</button><button class="tab">Десерты к столу</button><button class="tab">Подарочные наборы</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <div class="duo" id="about">
+    <div class="box red">
+      <h3 class="serif">Новогодний стол — без хлопот</h3>
+      <ul>
+        <li>Соберите торт, шишки и мандарины в одной корзине</li>
+        <li>Выберите удобный день: 28–31 декабря</li>
+        <li>Самовывоз с Пальмовой, 4 или доставка по Новороссийску</li>
+        <li>Кондитер подтвердит заказ в течение часа</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3 class="serif">Нас выбирают</h3>
+      <div class="rev"><b>5,0</b><div><div class="stars">★★★★★</div><span style="font-size:13px;color:var(--mut)">больше 110 отзывов на Яндекс Картах</span></div></div>
+      <p style="font-size:13.5px;color:var(--mut);margin-top:12px">Здесь будут живые отзывы гостей — подтягиваются с карт.</p>
+    </div>
+  </div>
+</div>
+
+<footer id="contacts"><div class="wrap">
+  <div class="logo"><b style="color:#fff">Kanela</b><small style="color:#e7bdb6">кондитерская · кофейня</small></div>
+  <div><b>Новороссийск, Пальмовая ул., 4</b> · Цемдолина</div>
+  <div>Заказ тортов · свадебные торты · кофейня</div>
+  <div class="demo">Демо-пример сайта, подготовлен для Kanela. Фото и цены новогодних позиций взяты из вашего Telegram-канала, начинки и остальное — для примера.</div>
+</div></footer>
+
+<div class="bar" id="bar"><div><span id="bq">1 позиция</span><b id="bs">0 ₽</b></div><button onclick="openCart()">Оформить</button></div>
+<div class="ov" id="ov" onclick="closeAll()"></div>
+<div class="sheet" id="sheet"></div>
+
+<script>
+const P=[
+ {id:'el',n:'Бисквитный торт «Ёлочка»',d:'Новогодний бисквитный торт, 1,2 кг',img:'c_elochka',p:3900,tag:'Хит',kind:'fix',cat:'Торты'},
+ {id:'ve',n:'Муссовый торт «Велюр» с топпером',d:'Велюровое покрытие, топпер «С Новым годом»',img:'c_velur',p:3500,kg:true,tag:'Новинка',cat:'Муссовые'},
+ {id:'ma',n:'Муссовый торт «Машинка»',d:'Красная машинка с ёлочкой на крыше',img:'c_mashinka',p:2000,kind:'fix',cat:'Муссовые'},
+ {id:'sh',n:'Корпусная шишка',d:'Пирожное в форме шишки, сахарная пудра',img:'c_shishka',p:450,pc:true,cat:'Десерты'},
+ {id:'md',n:'Корпусный мандарин',d:'Пирожное-мандарин к праздничному столу',img:'c_mandarin',p:380,pc:true,tag:'К столу',g:1,cat:'Десерты'},
+ {id:'nb',n:'Новогодний набор десертов',d:'Шишки, мандарины, печенье — в подарочной коробке',img:'c_nabor',p:2400,pc:true,set:true,cat:'Наборы'}
+];
+const F=['Ваниль — клубника','Шоколад — вишня','Фисташка — малина','Карамель — груша'];
+const DAYS=[['27','вс'],['28','пн'],['29','вт'],['30','ср'],['31','чт']];
+let cart=[],cur=null,st={};
+const R=n=>n.toLocaleString('ru-RU')+' ₽';
+const $=id=>document.getElementById(id);
+$('grid').innerHTML=P.map(p=>`<div class="card" onclick="openItem('${p.id}')"><div class="ph" style="background-image:url(img/${p.img}.jpg)">${p.tag?`<span class="tag ${p.g?'g':''}">${p.tag}</span>`:''}</div><div class="bd"><h3>${p.n}</h3><div class="ds">${p.d}</div><div class="ft"><div class="pr">${R(p.p)}${p.kg?' <small>/ кг</small>':p.pc?' <small>/ шт</small>':''}</div><button class="add">+</button></div></div></div>`).join('');
+function price(){const p=cur;let v=p.p;if(p.kg)v=p.p*st.w;return v*st.q}
+function openItem(id,pre){
+ cur=P.find(x=>x.id==id);st=Object.assign({w:1.5,f:0,q:cur.pc&&!cur.set?6:1,t:''},pre||{});renderItem();show()}
+function renderItem(){const p=cur;
+ $('sheet').innerHTML=`<div class="grab"></div><div class="sp" style="background-image:url(img/${p.img}.jpg)"><button class="x" onclick="closeAll()">✕</button></div><div class="sb"><h3>${p.n}</h3><div class="ds">${p.d}</div>
+ ${p.kg?`<div class="lbl">Вес</div><div class="opts">${[1,1.5,2,3].map(w=>`<button class="opt ${st.w==w?'on':''}" onclick="st.w=${w};renderItem()">${String(w).replace('.',',')} кг<small>${w<=1?'4–6':w<=1.5?'6–8':w<=2?'8–10':'12–15'} гостей</small></button>`).join('')}</div>`:''}
+ ${!p.pc?`<div class="lbl">Начинка</div><div class="opts">${F.map((f,i)=>`<button class="opt ${st.f==i?'on':''}" onclick="st.f=${i};renderItem()">${f}</button>`).join('')}</div>
+ <div class="lbl">Надпись на торте</div><input class="inp" placeholder="Например: С Новым годом, мама!" value="${st.t}" oninput="st.t=this.value">`:(p.set?'':'<div class="hint">Минимальный заказ — от 6 штук</div>')}
+ <div class="row"><div class="qty"><button onclick="st.q=Math.max(1,st.q-1);renderItem()">−</button><b>${st.q}</b><button onclick="st.q++;renderItem()">+</button></div><button class="go" onclick="addCur()"><span>В корзину</span><span>${R(price())}</span></button></div>
+ ${p.kg?`<div class="hint">${R(p.p)} за кг · цена пересчитывается автоматически</div>`:''}</div>`}
+function addCur(){const p=cur;cart.push({p,w:st.w,f:p.pc?null:F[st.f],t:st.t,q:st.q,s:price()});upd();closeAll()}
+function upd(){const n=cart.length,s=cart.reduce((a,c)=>a+c.s,0);$('cc').textContent=n;$('bq').textContent=n+(n==1?' позиция':n<5?' позиции':' позиций');$('bs').textContent=R(s);$('bar').classList.toggle('on',n>0)}
+let ck={d:3,tm:'14:00–16:00',dl:0,name:'',ph:''};
+function openCart(pre){if(pre)Object.assign(ck,pre);renderCart();show()}
+function renderCart(){const s=cart.reduce((a,c)=>a+c.s,0),del=ck.dl?350:0;
+ $('sheet').innerHTML=`<div class="grab"></div><div class="sb"><div style="display:flex;justify-content:space-between;align-items:center"><h3>Ваш заказ</h3><button class="x" style="position:static;background:#fff" onclick="closeAll()">✕</button></div>
+ <div style="margin-top:12px">${cart.length?cart.map(c=>`<div class="ci"><div class="im" style="background-image:url(img/${c.p.img}.jpg)"></div><div><b>${c.p.n}</b><span>${c.p.kg?String(c.w).replace('.',',')+' кг · ':''}${c.f?c.f:''}${c.p.pc?c.q+' шт':''}${c.t?' · «'+c.t+'»':''}</span></div><div class="p">${R(c.s)}</div></div>`).join(''):'<p class="hint">Корзина пуста</p>'}</div>
+ <div class="lbl">Дата получения</div><div class="days">${DAYS.slice(1).map((d,i)=>`<button class="day ${ck.d==i+1?'on':''}" onclick="ck.d=${i+1};renderCart()"><small>${d[1]}</small>${d[0]} дек</button>`).join('')}</div>
+ <div class="lbl">Время</div><div class="opts">${['10:00–12:00','12:00–14:00','14:00–16:00','16:00–18:00'].map(t=>`<button class="opt ${ck.tm==t?'on':''}" onclick="ck.tm='${t}';renderCart()">${t}</button>`).join('')}</div>
+ <div class="lbl">Получение</div><div class="two"><button class="opt ${!ck.dl?'on':''}" onclick="ck.dl=0;renderCart()">Самовывоз<small>Пальмовая, 4</small></button><button class="opt ${ck.dl?'on':''}" onclick="ck.dl=1;renderCart()">Доставка<small>по Новороссийску</small></button></div>
+ <div class="lbl">Контакты</div><div style="display:grid;gap:8px"><input class="inp" placeholder="Имя" value="${ck.name}" oninput="ck.name=this.value"><input class="inp" placeholder="+7 (___) ___-__-__" value="${ck.ph}" oninput="ck.ph=this.value"></div>
+ <div class="sum"><div><span>Десерты</span><span>${R(s)}</span></div>${del?`<div><span>Доставка</span><span>${R(del)}</span></div>`:''}<div class="t"><span>Итого</span><span>${R(s+del)}</span></div></div>
+ <button class="go" style="width:100%;margin-top:12px" onclick="done()"><span>Отправить заявку</span><span>→</span></button>
+ <div class="hint" style="text-align:center">Оплата при получении или предоплата по ссылке — как вам удобнее</div></div>`}
+function done(){const s=cart.reduce((a,c)=>a+c.s,0)+(ck.dl?350:0),d=DAYS[ck.d];
+ $('sheet').innerHTML=`<div class="grab"></div><div class="sb"><div class="ok"><div class="c">✓</div><h3>Заявка принята!</h3><p>Кондитер подтвердит заказ в течение часа.<br>${d[0]} декабря, ${ck.tm} · ${ck.dl?'доставка':'самовывоз, Пальмовая 4'}</p></div>
+ <div class="lbl" style="text-align:center">А так заявка приходит вам в Telegram</div>
+ <div class="tgn"><div class="hd"><div class="av">K</div><div><b style="color:#fff;font-size:13.5px">Kanela · заказы</b><br>бот</div></div>
+ <div class="msg">🎄 <b>Новый заказ №128</b><br>${cart.map(c=>'• '+c.p.n.replace(/«|»/g,'"')+(c.p.kg?', '+String(c.w).replace('.',',')+' кг':'')+(c.f?', '+c.f.toLowerCase():'')+(c.p.pc?' × '+c.q:'')+(c.t?', надпись «'+c.t+'»':'')).join('<br>')}<br><br>📅 <b>${d[0]} дек (${d[1]}), ${ck.tm}</b><br>📍 ${ck.dl?'Доставка':'Самовывоз'}<br>👤 ${ck.name||'Гость'}, ${ck.ph||'+7 900 000-00-00'}<br>💰 <b>${R(s)}</b></div>
+ <div class="bt"><span>✅ Подтвердить</span><span>✍️ Написать клиенту</span></div></div>
+ <button class="go" style="width:100%;margin-top:14px;justify-content:center" onclick="cart=[];upd();closeAll()">Готово</button></div>`;show()}
+function show(){$('ov').classList.add('on');$('sheet').classList.add('on');$('sheet').scrollTop=0}
+function closeAll(){$('ov').classList.remove('on');$('sheet').classList.remove('on')}
+/* состояния для скриншотов */
+(function(){const h=location.hash.slice(1);if(!h)return;
+ const fill=()=>{cart=[{p:P[1],w:1.5,f:F[2],t:'С Новым годом!',q:1,s:5250},{p:P[3],w:1,f:null,t:'',q:6,s:2700},{p:P[4],w:1,f:null,t:'',q:6,s:2280}];upd()};
+ document.querySelectorAll('.sheet,.ov').forEach(e=>e.style.transition='none');
+ if(h=='item'){openItem('ve',{f:2,t:'С Новым годом!'})}
+ if(h=='cart'){fill();openCart({d:4,tm:'12:00–14:00',name:'Анна',ph:'+7 918 123-45-67'})}
+ if(h=='done'){fill();ck={d:4,tm:'12:00–14:00',dl:0,name:'Анна',ph:'+7 918 123-45-67'};done()}
+ if(h=='bar'){fill()}
+})();
+</script>
+</body>
+</html>
