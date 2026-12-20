@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Спортивная Республика — каток, прокат и домики онлайн, Новокузнецк</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--fh:Unbounded,sans-serif;--fb:Manrope,sans-serif;--bg:#0b1630;--ink:#eef4ff;--mut:#9fb2d6;--card:#12224a;--line:#22386b;--acc:#38c6ff;--accink:#04122b;--acc2:#7fdcff;--hdbg:rgba(11,22,48,.85);--ftbg:#060d1e;--ftink:#a9bbdd;--shbg:#0f1d40}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.hd{position:sticky;top:0;z-index:20;background:var(--hdbg);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{font-family:var(--fh);font-size:21px;line-height:1.05;font-weight:700}.logo small{display:block;font-family:var(--fb);font-size:10.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
+.nav{display:none;gap:24px;font-size:14px;font-weight:600;color:var(--mut)}
+.bk{background:var(--acc);color:var(--accink);font-weight:800;border-radius:12px;padding:10px 16px;font-size:14px;white-space:nowrap}
+.sec{margin-top:40px}.sec h2{font-family:var(--fh);font-size:32px;line-height:1.05;margin-bottom:6px;font-weight:700}.sec .sd{color:var(--mut);margin-bottom:16px;font-size:14.5px}
+.kick{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc2);margin-bottom:8px}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:16/10;background:#ccc center/cover}
+.card .bd{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:17px;font-weight:800;line-height:1.2}.card p{font-size:13.5px;color:var(--mut);margin:4px 0 12px}
+.card .ft{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.pr{font-weight:800;font-size:18px}.pr small{font-size:12px;color:var(--mut);font-weight:600}
+.cb{background:var(--acc);color:var(--accink);font-weight:800;border-radius:12px;padding:10px 14px;font-size:13.5px}
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.gal div{aspect-ratio:1;border-radius:16px;background:#ccc center/cover}
+.info{display:grid;gap:10px}.ib{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.ib b{display:block;font-size:15px}.ib span{color:var(--mut);font-size:13.5px}
+footer{margin-top:44px;background:var(--ftbg);color:var(--ftink);padding:26px 0 40px;font-size:13.5px}footer .wrap{display:grid;gap:8px}footer .demo{opacity:.65;font-size:11.5px;margin-top:6px}
+/* шторка */
+.ov{position:fixed;inset:0;background:rgba(10,10,14,.55);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}.ov.on{opacity:1;pointer-events:auto}
+.sh{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--shbg);color:var(--ink);border-radius:24px 24px 0 0;max-height:94vh;overflow:auto;transform:translateY(105%);transition:transform .3s cubic-bezier(.2,.8,.2,1)}.sh.on{transform:none}
+.grab{width:42px;height:5px;border-radius:5px;background:var(--line);margin:9px auto 0}
+.sb{padding:14px 18px 22px}.sb .top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.sb h3{font-size:20px;font-weight:800;line-height:1.15}.sb .ds{color:var(--mut);font-size:13.5px;margin-top:2px}
+.x{width:34px;height:34px;border-radius:50%;background:var(--card);border:1px solid var(--line);font-size:16px;display:grid;place-items:center;flex:none}
+.lbl{font-size:11.5px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--mut);margin:16px 0 8px}
+.opts{display:flex;gap:7px;flex-wrap:wrap}
+.o{border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:9px 12px;font-weight:700;font-size:13.5px;line-height:1.2;text-align:center}
+.o small{display:block;font-size:10.5px;font-weight:700;color:var(--mut);text-transform:uppercase}
+.o.on{border-color:var(--acc);background:var(--acc);color:var(--accink)}.o.on small{color:inherit;opacity:.8}
+.o.busy{opacity:.35;text-decoration:line-through;pointer-events:none}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.inp{width:100%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px 13px;font:inherit;font-size:14.5px;outline:none}
+.cnt{display:flex;align-items:center;gap:6px;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:4px;width:max-content}
+.cnt button{width:36px;height:36px;border-radius:10px;font-size:19px;font-weight:800;background:var(--bg)}.cnt b{min-width:44px;text-align:center}
+.sum{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:16px;font-size:14px}
+.sum div{display:flex;justify-content:space-between;padding:3px 0;gap:10px}.sum .t{border-top:1px dashed var(--line);margin-top:6px;padding-top:9px;font-weight:800;font-size:17px}
+.go{width:100%;margin-top:12px;background:var(--acc);color:var(--accink);font-weight:800;border-radius:14px;padding:15px;font-size:15.5px}
+.hint{font-size:12px;color:var(--mut);margin-top:7px;text-align:center}
+.ok{text-align:center;padding-top:6px}.ok .c{width:62px;height:62px;border-radius:50%;background:#e3f4e6;color:#23803a;font-size:30px;display:grid;place-items:center;margin:4px auto 10px}
+.ok p{color:var(--mut);font-size:14px;margin-top:4px}
+.tgn{margin-top:14px;text-align:left;background:#17212b;border-radius:18px;padding:12px;color:#e8eef3}
+.tgn .h{display:flex;align-items:center;gap:9px;font-size:12px;color:#8ea2b5;margin-bottom:8px}.tgn .av{width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--accink);display:grid;place-items:center;font-weight:800}
+.tgn .m{background:#2b5278;border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:13px;line-height:1.45}.tgn .m b{color:#fff}
+.tgn .bt{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}.tgn .bt span{background:#24313d;border-radius:10px;padding:8px;text-align:center;font-size:12.5px;font-weight:700;color:#7fc1ff}
+@media(min-width:760px){.wrap{padding:0 28px}.nav{display:flex}.cards{grid-template-columns:repeat(3,1fr);gap:16px}.gal{grid-template-columns:repeat(4,1fr)}.info{grid-template-columns:repeat(3,1fr)}.sec{margin-top:60px}.sec h2{font-size:44px}
+.sh{left:50%;right:auto;width:470px;bottom:auto;top:50%;border-radius:24px;transform:translate(-50%,-46%);opacity:0;pointer-events:none;transition:all .25s}.sh.on{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}.grab{display:none}}
+
+.logo{font-size:15px}
+.hero{position:relative;margin-top:14px;border-radius:26px;overflow:hidden;min-height:540px;background:#050b19 url(img/track.jpg) center 70%/cover;display:flex;align-items:flex-end}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,11,25,.2),rgba(5,11,25,.35) 40%,rgba(5,11,25,.95))}
+.hero .in{position:relative;padding:24px 20px;width:100%}.hero h1{font-family:var(--fh);font-weight:800;font-size:38px;line-height:1;text-transform:uppercase;letter-spacing:-.01em}.hero h1 span{color:var(--acc)}
+.hero p{color:var(--mut);margin:10px 0 16px;max-width:480px}
+.sched{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sched div{background:rgba(18,34,74,.75);border:1px solid var(--line);border-radius:16px;padding:12px;backdrop-filter:blur(6px)}
+.sched b{display:block;font-family:var(--fh);font-size:15px}.sched span{font-size:12.5px;color:var(--mut)}.sched .on{border-color:var(--acc)}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:1;background-image:radial-gradient(2px 2px at 20% 30%,#fff8,transparent),radial-gradient(1.5px 1.5px at 70% 60%,#fff6,transparent),radial-gradient(2px 2px at 40% 80%,#fff5,transparent),radial-gradient(1px 1px at 85% 20%,#fff7,transparent);background-size:300px 300px;animation:sn 18s linear infinite;opacity:.6}
+@keyframes sn{to{background-position:0 600px,0 600px,0 600px,0 600px}}
+.wrap,.hd,footer{position:relative;z-index:2}
+@media(min-width:760px){.hero{min-height:620px}.hero .in{padding:48px}.hero h1{font-size:68px}.sched{grid-template-columns:repeat(4,1fr)}}
+</style></head>
+<body>
+<div class="snow"></div>
+<div class="hd"><div class="wrap"><a class="logo" href="#">Спортивная Республика<small>Новокузнецк</small></a>
+<nav class="nav"><a href="#act">Активности</a><a href="#domik">Домики</a><a href="#contacts">Контакты</a></nav><button class="bk" onclick="book('katok')">Купить билет</button></div></div>
+<div class="wrap">
+<section class="hero"><div class="in"><h1>Каток, лыжня<br>и <span>драйв</span> — онлайн</h1><p>Билет на сеанс катка, прокат коньков и лыж, снегоход и домики — бронируйте за минуту, без звонков.</p>
+<div class="sched"><div class="on"><b>Каток</b><span>12:30–22:00 · 4 сеанса</span></div><div><b>Прокат</b><span>10:00–22:00</span></div><div><b>Лыжная трасса</b><span>освещена вечером</span></div><div><b>Тюбинг</b><span>горка у кафе</span></div></div></div></section>
+<section class="sec" id="act"><div class="kick">Активности</div><h2>Что забронировать</h2><div class="sd">Свободные сеансы и время видно сразу — цена считается сама.</div><div class="cards"><div class="card"><div class="ph" style="display:grid;place-items:center;font-size:84px;background:radial-gradient(circle at 70% 20%,#5fd3ff,#0b2a5c 70%)">⛸</div><div class="bd"><h3>Каток</h3><p>Большой каток — 300 ₽ за сеанс, малый для детей до 7 лет — 200 ₽ без ограничения по времени.</p><div class="ft"><div class="pr">300 ₽ <small>/ сеанс</small></div><button class="cb" onclick="book('katok')">Билет</button></div></div></div>
+<div class="card"><div class="ph" style="background-image:url(img/ski.jpg)"></div><div class="bd"><h3>Прокат зимнего инвентаря</h3><p>Коньки, лыжи и тюбинги — забронируйте нужный размер заранее, чтобы не ждать.</p><div class="ft"><div class="pr">от 300 ₽ <small>/ час</small></div><button class="cb" onclick="book('prokat')">Бронь</button></div></div></div>
+<div class="card"><div class="ph" style="display:grid;place-items:center;font-size:84px;background:radial-gradient(circle at 30% 20%,#2b6fd6,#0b1f4d 70%)">🛷</div><div class="bd"><h3>Снегоход, «Дракон» и «Рыжая собака»</h3><p>Яркие зимние катания: на снегоходе и на «Драконе» с «Рыжей собакой» — дети в восторге.</p><div class="ft"><div class="pr">от 1 500 ₽ <small>/ заезд</small></div><button class="cb" onclick="book('snow')">Бронь</button></div></div></div></div></section>
+<section class="sec" id="domik"><div class="kick">Отдых с ночёвкой</div><h2>Домики на территории</h2><div class="sd">5 домиков до 6 человек. Весь домик — 7 000 ₽ в сутки или 900 ₽ с человека.</div><div class="cards"><div class="card"><div class="ph" style="background-image:url(img/domik.jpg)"></div><div class="bd"><h3>Домики на территории</h3><p>Уютные домики до 6 человек: природа, лес для прогулок, кафе и трасса рядом. От 2 суток.</p><div class="ft"><div class="pr">7 000 ₽ <small>/ сутки</small></div><button class="cb" onclick="book('domik')">Выбрать</button></div></div></div><div class="card"><div class="ph" style="display:grid;place-items:center;font-size:84px;background:radial-gradient(circle at 30% 30%,#ff8a3d,#5c1a0b 75%)">🏍</div><div class="bd"><h3>Мото-клуб «Республика драйва»</h3><p>Обучение детей 7–17 лет, прокат мотоциклов и квадроциклов, ремонт мототехники. Запись на пробное занятие — тоже онлайн.</p></div></div><div class="card"><div class="ph" style="background-image:url(img/roller.jpg)"></div><div class="bd"><h3>Секция «Лыжные гонки»</h3><p>Круглый год, лыжероллерная трасса летом.</p></div></div></div></section>
+<section class="sec" id="contacts"><div class="info"><div class="ib"><b>ул. Чернышева, 15</b><span>Новокузнецк</span></div><div class="ib"><b>5,0 ★ · 200+ отзывов</b><span>на Яндекс Картах</span></div><div class="ib"><b>Бронь онлайн 24/7</b><span>заявки сразу в Telegram</span></div></div></section>
+</div>
+<footer><div class="wrap"><b>Спортивная Республика</b><div>ул. Чернышева, 15 · Новокузнецк</div><div class="demo">Демо-пример сайта, подготовлен для «Спортивной Республики». Цены катка и домиков — из вашего канала, цены проката и катаний — для примера.</div></div></footer>
+<div class="ov" id="ov" onclick="hide()"></div><div class="sh" id="sh"></div>
+<script>window.CFG={"brand": "Спортивная Республика", "emoji": "⛸", "items": [{"id": "katok", "name": "Каток", "short": "Большой каток — по сеансам, малый — для детей до 7 лет", "desc": "Большой каток — 300 ₽ за сеанс, малый для детей до 7 лет — 200 ₽ без ограничения по времени.", "price": 300, "unit": "/ сеанс", "phstyle": "display:grid;place-items:center;font-size:84px;background:radial-gradient(circle at 70% 20%,#5fd3ff,#0b2a5c 70%)", "phtext": "⛸", "mode": "session", "optLbl": "Каток", "opts": [["Большой · сеанс", 300], ["Малый (дети до 7)", 200]], "g": [1, 10], "gLbl": "Человек", "times": ["12:30–14:00", "15:00–16:30", "17:30–19:00", "20:00–22:00"], "timeLbl": "Сеанс", "busy": 2, "cta": "Купить билет", "btn": "Билет"}, {"id": "prokat", "name": "Прокат зимнего инвентаря", "short": "Коньки, лыжи, тюбинги", "desc": "Коньки, лыжи и тюбинги — забронируйте нужный размер заранее, чтобы не ждать.", "price": 300, "unit": "/ час", "from_": 1, "img": "ski", "mode": "slot", "hourly": 1, "hours": [1, 2, 3], "optLbl": "Что берём", "opts": [["Коньки", 300], ["Лыжи", 400], ["Тюбинг", 250]], "g": [1, 8], "gLbl": "Комплектов", "perGuest": 1, "times": ["10:00", "12:00", "14:00", "16:00", "18:00", "20:00"], "busy": 3, "btn": "Бронь"}, {"id": "snow", "name": "Снегоход, «Дракон» и «Рыжая собака»", "short": "Катание для всей семьи", "desc": "Яркие зимние катания: на снегоходе и на «Драконе» с «Рыжей собакой» — дети в восторге.", "price": 1500, "unit": "/ заезд", "from_": 1, "phstyle": "display:grid;place-items:center;font-size:84px;background:radial-gradient(circle at 30% 20%,#2b6fd6,#0b1f4d 70%)", "phtext": "🛷", "mode": "session", "optLbl": "Катание", "opts": [["Снегоход", 1500], ["«Дракон»", 500], ["«Рыжая собака»", 500]], "g": [1, 6], "gLbl": "Человек", "times": ["11:00", "12:00", "13:00", "14:00", "15:00", "16:00"], "timeLbl": "Время", "busy": 3, "btn": "Бронь"}, {"id": "domik", "name": "Домики на территории", "short": "5 уютных домиков · от 2 суток", "desc": "Уютные домики до 6 человек: природа, лес для прогулок, кафе и трасса рядом. От 2 суток.", "price": 7000, "unit": "/ сутки", "img": "domik", "mode": "nights", "nights": [2], "nMin": 2, "pgOpt": 1, "optLbl": "Как снимаем", "opts": [["Весь домик", 7000], ["Место · 900 ₽/чел", 900]], "g": [1, 6], "gLbl": "Гостей", "btn": "Выбрать"}], "shots": {"b": ["katok", {"name": "Анна", "ph": "+7 913 123-45-67", "t": "17:30–19:00", "g": 3}], "ok": ["katok", {"name": "Анна", "ph": "+7 913 123-45-67", "t": "17:30–19:00", "g": 3}, 1]}};
+const C=window.CFG;const $=id=>document.getElementById(id);const R=n=>Math.round(n).toLocaleString('ru-RU')+' ₽';
+const WD=['вс','пн','вт','ср','чт','пт','сб'],MO=['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'];
+const BASE=C.base?new Date(C.base):new Date();
+function day(i){const d=new Date(BASE);d.setDate(d.getDate()+i);return d}
+function dl(i){const d=day(i);return {w:!C.base&&i==0?'сегодня':!C.base&&i==1?'завтра':WD[d.getDay()],d:d.getDate()+' '+MO[d.getMonth()],n:d.getDate()}}
+function busy(it,di,t){let h=0;const s=it.id+di+t;for(const ch of s)h=(h*31+ch.charCodeAt(0))%997;return h%10<(it.busy??4)}
+let it=null,st={};
+function book(id,pre){it=C.items.find(x=>x.id==id);st=Object.assign({d:0,t:null,h:it.hours?it.hours[0]:1,g:it.g?it.g[0]:1,n:it.nights?it.nights[0]:1,name:'',ph:'',opt:0},pre||{});
+ if(it.times&&st.t!=null&&busy(it,st.d,st.t))st.t=null;if(st.t==null&&it.times){st.t=it.times.find(t=>!busy(it,st.d,t))||null}draw();show()}
+function total(){let p=it.price;if(it.opts)p=it.opts[st.opt][1];if(it.mode=='slot')return p*(it.perGuest?st.g:1)*(it.hourly?st.h:1);if(it.mode=='nights')return p*st.n*(it.pgOpt!=null&&st.opt==it.pgOpt?st.g:1);if(it.mode=='session')return p*st.g;return p}
+function draw(){const days=[...Array(it.mode=='nights'?8:4).keys()];
+ let h=`<div class="grab"></div><div class="sb"><div class="top"><div><h3>${it.name}</h3><div class="ds">${it.short||''}</div></div><button class="x" onclick="hide()">✕</button></div>`;
+ if(it.opts)h+=`<div class="lbl">${it.optLbl||'Вариант'}</div><div class="opts">${it.opts.map((o,i)=>`<button class="o ${st.opt==i?'on':''}" onclick="st.opt=${i};draw()">${o[0]}<small>${R(o[1])}</small></button>`).join('')}</div>`;
+ if(it.mode!='cert'){h+=`<div class="lbl">${it.mode=='nights'?'Заезд':'Дата'}</div><div class="days">${days.map(i=>{const x=dl(i);return `<button class="o ${st.d==i?'on':''}" onclick="st.d=${i};st.t=null;${it.times?'st.t=(it.times.find(t=>!busy(it,'+i+',t))||null);':''}draw()"><small>${x.w}</small>${x.d}</button>`}).join('')}</div>`}
+ if(it.times)h+=`<div class="lbl">${it.timeLbl||'Время'} <span style="text-transform:none;letter-spacing:0;font-weight:600">· зачёркнуто — занято</span></div><div class="opts">${it.times.map(t=>`<button class="o ${busy(it,st.d,t)?'busy':''} ${st.t==t?'on':''}" onclick="st.t='${t}';draw()">${t}</button>`).join('')}</div>`;
+ if(it.hours)h+=`<div class="lbl">Длительность</div><div class="opts">${it.hours.map(x=>`<button class="o ${st.h==x?'on':''}" onclick="st.h=${x};draw()">${x} ч</button>`).join('')}</div>`;
+ if(it.nights)h+=`<div class="lbl">Ночей</div><div class="cnt"><button onclick="st.n=Math.max(it.nMin||1,st.n-1);draw()">−</button><b>${st.n}</b><button onclick="st.n=Math.min(21,st.n+1);draw()">+</button></div>`;
+ if(it.g)h+=`<div class="lbl">${it.gLbl||'Гостей'}</div><div class="cnt"><button onclick="st.g=Math.max(${it.g[0]},st.g-1);draw()">−</button><b>${st.g}</b><button onclick="st.g=Math.min(${it.g[1]},st.g+1);draw()">+</button></div>`;
+ if(it.mode=='cert')h+=`<div class="lbl">Кому сертификат</div><input class="inp" placeholder="Имя получателя" value="${st.to||''}" oninput="st.to=this.value">`;
+ h+=`<div class="lbl">Контакты</div><div style="display:grid;gap:8px"><input class="inp" placeholder="Имя" value="${st.name}" oninput="st.name=this.value"><input class="inp" placeholder="+7 (___) ___-__-__" value="${st.ph}" oninput="st.ph=this.value"></div>`;
+ h+=`<div class="sum">${sumRows()}<div class="t"><span>Итого</span><span>${R(total())}</span></div></div><button class="go" onclick="done()">${it.cta||'Забронировать'}</button><div class="hint">${C.payHint||'Предоплата онлайн или оплата на месте — как настроите'}</div></div>`;
+ $('sh').innerHTML=h}
+function sumRows(){const x=dl(st.d),o=it.opts?it.opts[st.opt][0]:'';let r=[];
+ if(o)r.push([it.optLbl||'Вариант',o]);
+ if(it.mode=='nights'){const e=dl(st.d+st.n);r.push(['Даты',x.d+' — '+e.d]);const pp=it.opts?it.opts[st.opt][1]:it.price;r.push([R(pp)+' × '+st.n+' ноч.'+(it.pgOpt!=null&&st.opt==it.pgOpt?' × '+st.g+' чел.':''),R(total())])}
+ else if(it.mode=='cert'){r.push(['Сертификат',it.name])}
+ else{r.push(['Когда',x.d+(st.t?', '+st.t:'')]);if(it.hourly)r.push(['Время',st.h+' ч × '+R(it.opts?it.opts[st.opt][1]:it.price)]);if(it.g)r.push([it.gLbl||'Гостей',st.g+(it.perGuest||it.mode=='session'?' × '+R(it.opts?it.opts[st.opt][1]:it.price):'')])}
+ return r.map(a=>`<div><span>${a[0]}</span><span>${a[1]}</span></div>`).join('')}
+function done(){const x=dl(st.d);let when=it.mode=='cert'?'электронный, на почту/в Telegram':it.mode=='nights'?x.d+' — '+dl(st.d+st.n).d+' ('+st.n+' ноч.)':x.d+(st.t?', '+st.t:'')+(it.hourly?' · '+st.h+' ч':'');
+ $('sh').innerHTML=`<div class="grab"></div><div class="sb"><div class="ok"><div class="c">✓</div><h3>${it.mode=='cert'?'Заказ принят!':'Бронь принята!'}</h3><p>${it.name}${it.opts?' · '+it.opts[st.opt][0]:''}<br>${when}</p></div>
+ <div class="lbl" style="text-align:center">А так заявка сразу приходит вам в Telegram</div>
+ <div class="tgn"><div class="h"><div class="av">${C.brand[0]}</div><div><b style="color:#fff;font-size:13.5px">${C.brand} · бронь</b><br>бот</div></div>
+ <div class="m">${C.emoji||'🔔'} <b>${it.mode=='cert'?'Новый сертификат':'Новая бронь'} №${C.no||214}</b><br>${it.name}${it.opts?' — '+it.opts[st.opt][0]:''}<br>📅 <b>${when}</b>${it.g?'<br>👥 '+st.g+' '+(it.gUnit||'чел.'):''}${st.to?'<br>🎁 Кому: '+st.to:''}<br>👤 ${st.name||'Гость'}, ${st.ph||'+7 900 000-00-00'}<br>💰 <b>${R(total())}</b>${C.prepay?' · предоплата '+R(total()*C.prepay):''}</div>
+ <div class="bt"><span>✅ Подтвердить</span><span>✍️ Написать</span></div></div>
+ <button class="go" onclick="hide()">Готово</button></div>`;show()}
+function show(){$('ov').classList.add('on');$('sh').classList.add('on');$('sh').scrollTop=0}
+function hide(){$('ov').classList.remove('on');$('sh').classList.remove('on')}
+(function(){const h=location.hash.slice(1);if(!h)return;document.querySelectorAll('.sh,.ov').forEach(e=>e.style.transition='none');
+ const s=C.shots||{};if(s[h]){const [id,pre,fin]=s[h];book(id,pre);if(fin)done()}})();
+</script>
+</body></html>
