@@ -76,6 +76,14 @@ section h2{font-size:38px;margin-bottom:30px}
 .cta p{opacity:.9;margin-bottom:24px}
 .cta .btn{background:#fff;color:var(--ink)}
 footer{padding:40px 0;color:var(--mute);font-size:14px;text-align:center}
+.rv{background:#fff;border:1px solid var(--line);border-radius:28px;padding:40px 44px;display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start}
+.rv .q{font:800 72px/0.8 Unbounded;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.rv blockquote{font-size:19px;line-height:1.55;color:var(--ink)}
+.rv blockquote p+p{margin-top:12px}
+.rv .who{margin-top:20px;display:flex;align-items:center;gap:12px;color:var(--ink2);font-size:15px}
+.rv .who i{width:42px;height:42px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:700 17px Unbounded;font-style:normal}
+.rv .who b{color:var(--ink);display:block}
+@media (max-width:860px){.rv{grid-template-columns:1fr;padding:26px 22px;gap:6px}.rv .q{font-size:54px}.rv blockquote{font-size:17px}}
 @media (max-width:860px){
   .hero h1{font-size:36px}
   .services,.works,.bot,.steps,.auto{grid-template-columns:1fr}
@@ -127,6 +135,14 @@ footer{padding:40px 0;color:var(--mute);font-size:14px;text-align:center}
     <div class="fl"><i>📊</i><div><b>Отчёт владельцу</b><span>итог дня: заявки, время ответа, выручка</span></div></div>
   </div>
 </div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="lbl">Отзыв клиента</div><h2>Что говорят заказчики</h2>
+  <div class="rv"><div class="q">“</div><div>
+    <blockquote><p>Георгий, спасибо за бота! Я думала, это всё делается только у крупных компаний, а оказывается, есть специалисты, которые по доступной цене сделают для нас, маленьких бизнесов. Всё оперативно, красочно, всё работает.</p><p>Первый раз увидела колесо фортуны […] и срочно захотела такое же — получилось намного лучше! И всего за один день. Другой бот, который считает стоимость услуг и сразу передаёт информацию менеджеру, — отдельная любовь. В общем, всё супер!</p></blockquote>
+    <div class="who"><i>А</i><div><b>Анастасия</b>ХОЗБЛОК · два Telegram-бота: колесо фортуны и калькулятор стоимости</div></div>
+  </div></div>
+</div></section>
 
 <section style="padding-top:0"><div class="wrap">
   <div class="lbl">Как работаю</div><h2>Просто и прозрачно</h2>
