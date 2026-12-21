@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Цветочная лавка — букеты с доставкой по Анапе</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1f5a45;--g2:#2d7a5e;--deep:#123a2c;--pink:#d9467a;--pink2:#f2a7c0;--pinkbg:#fdeef3;--ink:#1d2a24;--cream:#fbf8f3;--paper:#fff;--line:#e6e2d8;--mut:#76817a;--gold:#c9a25a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;color:var(--ink);background:var(--cream);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.serif{font-family:'Cormorant Garamond',serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.top{background:var(--deep);color:#cfe6dc;font-size:12.5px;text-align:center;padding:8px 12px}
+.top b{color:#fff}
+header{position:sticky;top:0;z-index:20;background:rgba(251,248,243,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;line-height:1}
+.mark{width:40px;height:40px;border-radius:50%;border:2.5px solid var(--g2);display:grid;place-items:center;position:relative;background:#fff}
+.mark:before{content:"";position:absolute;inset:3px;border-radius:50%;border:2px dashed var(--pink2)}
+.mark span{font-size:17px}
+.logo b{font-family:'Cormorant Garamond',serif;font-size:25px;font-weight:600;color:var(--g);letter-spacing:-.01em;display:block}
+.logo small{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);display:block;margin-top:3px}
+nav{display:none;gap:26px;font-size:14px;font-weight:600;color:#3f5249}
+.cartbtn{display:flex;align-items:center;gap:8px;background:var(--g);color:#fff;border-radius:40px;padding:9px 15px 9px 13px;font-weight:700;font-size:14px;box-shadow:0 6px 18px -6px rgba(31,90,69,.6)}
+.cartbtn i{font-style:normal;background:#fff;color:var(--g);border-radius:20px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+.hero{position:relative;margin:14px 0 0;border-radius:26px;overflow:hidden;min-height:540px;color:#fff;display:flex;align-items:flex-end;background:#123a2c url(img/hero.jpg) center 45%/cover}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,22,.05) 15%,rgba(10,30,22,.5) 50%,rgba(10,30,22,.93))}
+.hero .in{position:relative;padding:26px 22px 24px;width:100%;z-index:1}
+.chip{display:inline-flex;gap:7px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);backdrop-filter:blur(6px);border-radius:30px;padding:6px 12px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.chip:before{content:"";width:7px;height:7px;border-radius:50%;background:#7ee08a;box-shadow:0 0 0 3px rgba(126,224,138,.3)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:46px;line-height:.98;margin:14px 0 10px;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--pink2)}
+.hero p{font-size:15.5px;color:#e3efe9;max-width:450px}
+.hero .cta{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+.b1{background:var(--pink);color:#fff;font-weight:800;border-radius:14px;padding:14px 20px;font-size:15px;box-shadow:0 10px 24px -10px rgba(217,70,122,.8)}
+.b2{border:1.5px solid rgba(255,255,255,.6);color:#fff;font-weight:700;border-radius:14px;padding:13px 18px;font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.facts div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:10px 10px 9px}
+.facts b{display:block;font-size:19px;font-weight:800}
+.facts span{font-size:11.5px;color:#d3e6dd;line-height:1.25;display:block}
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0 6px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:14px}
+.step i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--pinkbg);color:var(--pink);font-weight:800;font-size:14px;margin-bottom:8px}
+.step b{display:block;font-size:14px}
+.step span{font-size:12.5px;color:var(--mut);line-height:1.35;display:block;margin-top:2px}
+.sec{margin:34px 0 0}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin-bottom:14px}
+.sh h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:36px;line-height:1;letter-spacing:-.01em}
+.sh h2 em{color:var(--pink);font-style:italic}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin-bottom:14px;padding-bottom:2px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{white-space:nowrap;border:1.5px solid var(--line);background:#fff;border-radius:30px;padding:8px 15px;font-weight:700;font-size:13.5px;color:#3f5249}
+.tab.on{background:var(--g);border-color:var(--g);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:var(--paper);border-radius:20px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;cursor:pointer}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(18,58,44,.45)}
+.card .ph{position:relative;aspect-ratio:1/1.1;background:#eee center/cover}
+.tag{position:absolute;left:9px;top:9px;background:var(--pink);color:#fff;font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;border-radius:20px;padding:4px 9px}
+.tag.g{background:var(--g)}
+.card .bd{padding:11px 12px 12px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:14.5px;font-weight:800;line-height:1.2}
+.card .ds{font-size:12px;color:var(--mut);margin:3px 0 10px;line-height:1.3}
+.card .ft{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:6px}
+.pr{font-weight:800;font-size:16px}
+.pr small{font-weight:600;font-size:11.5px;color:var(--mut)}
+.add{width:36px;height:36px;border-radius:12px;background:var(--g);color:#fff;font-size:22px;line-height:1;display:grid;place-items:center;font-weight:500}
+.duo{display:grid;gap:12px;margin-top:34px}
+.box{border-radius:22px;padding:22px;background:var(--paper);border:1px solid var(--line)}
+.box.gr{background:var(--g);color:#fff;border:0;position:relative;overflow:hidden}
+.box.gr:after{content:"";position:absolute;right:-40px;bottom:-40px;width:180px;height:180px;border-radius:50%;background:rgba(255,255,255,.07)}
+.box h3{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;line-height:1.05;margin-bottom:10px}
+.box ul{list-style:none;display:grid;gap:8px;font-size:14px}
+.box li{display:flex;gap:10px}
+.box li:before{content:"✿";color:var(--pink2)}
+.rev{display:flex;align-items:center;gap:12px;margin-top:6px}
+.rev b{font-size:40px;font-weight:800;line-height:1}
+.stars{color:#f5b400;letter-spacing:2px;font-size:16px}
+footer{margin-top:34px;background:var(--deep);color:#cfe6dc;padding:26px 0 110px;font-size:13.5px}
+footer .wrap{display:grid;gap:14px}
+footer b{color:#fff}
+.demo{font-size:11.5px;opacity:.7}
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;background:var(--ink);color:#fff;border-radius:18px;padding:12px 14px 12px 16px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 16px 40px -10px rgba(0,0,0,.5);transform:translateY(140%);transition:transform .3s}
+.bar.on{transform:none}
+.bar span{font-size:12.5px;color:#c6d3cc;display:block}
+.bar b{font-size:17px}
+.bar button{background:var(--pink);color:#fff;font-weight:800;border-radius:12px;padding:11px 16px;font-size:14px}
+.ov{position:fixed;inset:0;background:rgba(8,24,18,.55);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.ov.on{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--cream);border-radius:26px 26px 0 0;max-height:94vh;overflow:auto;transform:translateY(105%);transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.sheet.on{transform:none}
+.grab{width:42px;height:5px;border-radius:5px;background:#d4d0c4;margin:9px auto 0}
+.sp{position:relative;height:240px;background:#ddd center/cover;margin:10px 14px 0;border-radius:20px}
+.x{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);font-size:18px;display:grid;place-items:center}
+.sb{padding:14px 18px 20px}
+.sb h3{font-size:21px;font-weight:800;line-height:1.15}
+.sb .ds{color:var(--mut);font-size:13.5px;margin:4px 0 6px}
+.lbl{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:14px 0 8px}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:9px 13px;font-weight:700;font-size:13.5px;text-align:left}
+.opt small{display:block;font-weight:600;font-size:11px;color:var(--mut)}
+.opt.on{border-color:var(--g);background:#e9f3ee;color:var(--g)}
+.opt.on small{color:var(--g)}
+.inp{width:100%;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:12px 13px;font:inherit;font-size:14.5px;color:var(--ink);outline:none}
+.inp:focus{border-color:var(--g)}
+textarea.inp{resize:none;height:74px}
+.row{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:18px}
+.qty{display:flex;align-items:center;gap:4px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:4px}
+.qty button{width:34px;height:34px;border-radius:10px;font-size:19px;font-weight:700;background:var(--cream)}
+.qty b{min-width:26px;text-align:center}
+.go{flex:1;background:var(--g);color:#fff;font-weight:800;border-radius:14px;padding:14px 16px;font-size:15px;display:flex;justify-content:space-between}
+.go.pk{background:var(--pink)}
+.hint{font-size:12px;color:var(--mut);margin-top:6px}
+.chk{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 13px;font-weight:700;font-size:13.5px;width:100%;margin-top:8px}
+.chk i{width:20px;height:20px;border-radius:6px;border:2px solid var(--line);display:grid;place-items:center;font-style:normal;font-size:13px;color:#fff;flex:none}
+.chk.on i{background:var(--g);border-color:var(--g)}
+.chk small{display:block;font-weight:600;font-size:11.5px;color:var(--mut)}
+.ci{display:flex;gap:11px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:9px;margin-bottom:8px}
+.ci .im{width:58px;height:58px;border-radius:12px;background:#eee center/cover;flex:none}
+.ci b{font-size:14px;display:block;line-height:1.2}
+.ci span{font-size:12px;color:var(--mut);display:block;line-height:1.3}
+.ci .p{margin-left:auto;font-weight:800;white-space:nowrap}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.day{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px 4px;text-align:center;font-weight:800;font-size:15px}
+.day small{display:block;font-size:10.5px;font-weight:700;color:var(--mut);text-transform:uppercase}
+.day.on{border-color:var(--g);background:var(--g);color:#fff}
+.day.on small{color:#bfe0d2}
+.sum{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-top:14px;font-size:14px}
+.sum div{display:flex;justify-content:space-between;padding:3px 0}
+.sum .t{border-top:1px dashed var(--line);margin-top:6px;padding-top:9px;font-weight:800;font-size:17px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ok{text-align:center;padding:8px 6px 0}
+.ok .c{width:64px;height:64px;border-radius:50%;background:#e5f4e7;color:var(--g);font-size:32px;display:grid;place-items:center;margin:4px auto 10px}
+.ok h3{font-size:22px}
+.ok p{color:var(--mut);font-size:14px;margin-top:4px}
+.tgn{margin-top:16px;text-align:left;background:#17212b;border-radius:18px;padding:12px;color:#e8eef3}
+.tgn .hd{display:flex;align-items:center;gap:9px;font-size:12.5px;color:#8ea2b5;margin-bottom:8px}
+.tgn .av{width:30px;height:30px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font-size:15px}
+.tgn .msg{background:#2b5278;border-radius:14px 14px 14px 4px;padding:10px 12px;font-size:13px;line-height:1.45}
+.tgn .msg b{color:#fff}
+.tgn .bt{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px}
+.tgn .bt span{background:#24313d;border-radius:10px;padding:8px;text-align:center;font-size:12.5px;font-weight:700;color:#7fc1ff}
+@media(min-width:760px){
+  .wrap{padding:0 28px}
+  nav{display:flex}
+  .hero{min-height:600px}
+  .hero .in{padding:48px 48px 40px;max-width:720px}
+  .hero h1{font-size:76px}
+  .hero p{font-size:17px}
+  .facts{max-width:520px}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .grid{grid-template-columns:repeat(4,1fr);gap:18px}
+  .card h3{font-size:16px}
+  .duo{grid-template-columns:1.2fr 1fr}
+  .sh h2{font-size:48px}
+  .sheet{left:50%;right:auto;width:460px;bottom:auto;top:50%;border-radius:26px;transform:translate(-50%,-46%) scale(.97);opacity:0;pointer-events:none;transition:all .25s}
+  .sheet.on{transform:translate(-50%,-50%);opacity:1;pointer-events:auto}
+  .grab{display:none}
+  .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,30,22,.75),rgba(10,30,22,0) 65%)}
+}
+</style>
+</head>
+<body>
+<div class="top">🎄 Принимаем заказы на <b>Новый год</b> — доставка по Анапе 31 декабря до 20:00</div>
+<header><div class="wrap">
+  <a class="logo" href="#"><div class="mark"><span>🌸</span></div><div><b>Цветочная лавка</b><small>букеты · Анапа</small></div></a>
+  <nav><a href="#catalog">Букеты</a><a href="#how">Как заказать</a><a href="#about">Доставка</a><a href="#contacts">Контакты</a></nav>
+  <button class="cartbtn" onclick="openCart()">Корзина <i id="cc">0</i></button>
+</div></header>
+
+<div class="wrap">
+  <section class="hero">
+    <div class="in">
+      <span class="chip">Доставка сегодня</span>
+      <h1>Букеты, которые<br><em>дарят радость</em></h1>
+      <p>Выберите букет, дату и время доставки, напишите открытку — и мы привезём цветы по Анапе. Без звонков и долгой переписки.</p>
+      <div class="cta"><a class="b1" href="#catalog">Выбрать букет</a><a class="b2" href="#how">Как это работает</a></div>
+      <div class="facts">
+        <div><b>5,0 ★</b><span>рейтинг на Яндекс Картах</span></div>
+        <div><b>~200</b><span>отзывов покупателей</span></div>
+        <div><b>от 2 ч</b><span>доставка по Анапе</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="steps" id="how">
+    <div class="step"><i>1</i><b>Выберите букет</b><span>Фото, состав и цена сразу видны</span></div>
+    <div class="step"><i>2</i><b>Размер и открытка</b><span>Цена пересчитывается сама</span></div>
+    <div class="step"><i>3</i><b>Дата и время</b><span>Доставка или самовывоз с Терской, 54</span></div>
+    <div class="step"><i>4</i><b>Заказ у флориста</b><span>Мгновенно приходит в Telegram</span></div>
+  </div>
+
+  <section class="sec" id="catalog">
+    <div class="sh"><h2>Наши <em>букеты</em></h2></div>
+    <div class="tabs" id="tabs"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <div class="duo" id="about">
+    <div class="box gr">
+      <h3 class="serif">Доставка без хлопот</h3>
+      <ul>
+        <li>Доставка по Анапе в выбранный интервал, от 2 часов</li>
+        <li>Пришлём фото букета перед отправкой</li>
+        <li>Можно анонимно — не скажем, от кого цветы</li>
+        <li>Самовывоз: Анапа, Терская ул., 54</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h3 class="serif">Нас выбирают</h3>
+      <div class="rev"><b>5,0</b><div><div class="stars">★★★★★</div><span style="font-size:13px;color:var(--mut)">почти 200 отзывов на Яндекс Картах</span></div></div>
+      <p style="font-size:13.5px;color:var(--mut);margin-top:12px">Здесь будут живые отзывы покупателей — подтягиваются с карт.</p>
+    </div>
+  </div>
+</div>
+
+<footer id="contacts"><div class="wrap">
+  <div class="logo"><div class="mark"><span>🌸</span></div><div><b style="color:#fff">Цветочная лавка</b><small style="color:#a9cbbd">букеты · Анапа</small></div></div>
+  <div><b>Анапа, Терская ул., 54</b></div>
+  <div>Букеты · доставка цветов · композиции к праздникам</div>
+  <div class="demo">Демо-пример сайта, подготовлен для «Цветочной лавки». Фото и цены — для примера, в настоящем сайте будут ваши букеты, цены и оформление.</div>
+</div></footer>
+
+<div class="bar" id="bar"><div><span id="bq">1 букет</span><b id="bs">0 ₽</b></div><button onclick="openCart()">Оформить</button></div>
+<div class="ov" id="ov" onclick="closeAll()"></div>
+<div class="sheet" id="sheet"></div>
+
+<script>
+const P=[
+ {id:'wi',n:'«Зимняя сказка»',d:'Белые розы, серебристые ветви, хвоя',img:'b_winter',p:3900,tag:'Новый год',cat:'Новогодние'},
+ {id:'pi',n:'«Пионовидный»',d:'Пионовидные гвоздики и розы в розовых тонах',img:'b_pion',p:3200,tag:'Хит',cat:'Розы'},
+ {id:'br',n:'«Солнечный»',d:'Подсолнух, красные розы, гвоздики',img:'b_bright',p:3600,cat:'Яркие'},
+ {id:'te',n:'«Нежность»',d:'Кремовые и сиреневые розы',img:'b_tender',p:4500,cat:'Розы'},
+ {id:'tu',n:'Тюльпаны',d:'Розовые тюльпаны, поштучно или букетом',img:'b_tulips',p:190,pc:true,tag:'Свежие',g:1,cat:'Моно'},
+ {id:'au',n:'Авторский букет',d:'Сборный букет на вкус флориста',img:'b_author',p:2900,cat:'Авторские'},
+ {id:'ao',n:'«Тёплый вечер»',d:'Розы, хризантемы, сухоцветы',img:'b_autumn',p:4200,cat:'Авторские'},
+ {id:'me',n:'«Полевой»',d:'Ромашки, гвоздики, зелень',img:'b_meadow',p:2600,cat:'Яркие'}
+];
+const S=[['S','стандарт',1],['M','побольше',1.4],['L','роскошный',1.9]];
+const CATS=['Все','Новогодние','Розы','Авторские','Яркие','Моно'];
+const now=new Date();const WD=['вс','пн','вт','ср','чт','пт','сб'];
+const DAYS=[0,1,2,3].map(i=>{const d=new Date(now);d.setDate(d.getDate()+i);return[i==0?'Сегодня':i==1?'Завтра':d.getDate()+'.'+String(d.getMonth()+1).padStart(2,'0'),WD[d.getDay()],d.getDate()+' '+['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'][d.getMonth()]]});
+let cart=[],cur=null,st={},cat='Все';
+const R=n=>Math.round(n).toLocaleString('ru-RU')+' ₽';
+const $=id=>document.getElementById(id);
+function renderTabs(){$('tabs').innerHTML=CATS.map(c=>`<button class="tab ${c==cat?'on':''}" onclick="cat='${c}';renderTabs();renderGrid()">${c}</button>`).join('')}
+function renderGrid(){$('grid').innerHTML=P.filter(p=>cat=='Все'||p.cat==cat).map(p=>`<div class="card" onclick="openItem('${p.id}')"><div class="ph" style="background-image:url(img/${p.img}.jpg)">${p.tag?`<span class="tag ${p.g?'g':''}">${p.tag}</span>`:''}</div><div class="bd"><h3>${p.n}</h3><div class="ds">${p.d}</div><div class="ft"><div class="pr">${p.pc?'':'от '}${R(p.p)}${p.pc?' <small>/ шт</small>':''}</div><button class="add">+</button></div></div></div>`).join('')}
+renderTabs();renderGrid();
+function price(){const p=cur;return p.pc?p.p*st.n:Math.round(p.p*S[st.s][2]/100)*100*st.q}
+function openItem(id,pre){cur=P.find(x=>x.id==id);st=Object.assign({s:0,q:1,n:15,card:''},pre||{});renderItem();show()}
+function renderItem(){const p=cur;
+ $('sheet').innerHTML=`<div class="grab"></div><div class="sp" style="background-image:url(img/${p.img}.jpg)"><button class="x" onclick="closeAll()">✕</button></div><div class="sb"><h3>${p.n}</h3><div class="ds">${p.d}</div>
+ ${p.pc?`<div class="lbl">Количество</div><div class="opts">${[9,15,25,51].map(n=>`<button class="opt ${st.n==n?'on':''}" onclick="st.n=${n};renderItem()">${n} шт<small>${R(p.p*n)}</small></button>`).join('')}</div>`
+ :`<div class="lbl">Размер</div><div class="opts">${S.map((s,i)=>`<button class="opt ${st.s==i?'on':''}" onclick="st.s=${i};renderItem()">${s[0]} · ${s[1]}<small>${R(Math.round(p.p*s[2]/100)*100)}</small></button>`).join('')}</div>`}
+ <div class="lbl">Текст открытки</div><textarea class="inp" placeholder="Например: С Новым годом, любимая! 🎄" oninput="st.card=this.value">${st.card}</textarea>
+ <div class="hint">Открытка в подарок, напишем от руки</div>
+ <div class="row">${p.pc?'':`<div class="qty"><button onclick="st.q=Math.max(1,st.q-1);renderItem()">−</button><b>${st.q}</b><button onclick="st.q++;renderItem()">+</button></div>`}<button class="go" onclick="addCur()"><span>В корзину</span><span>${R(price())}</span></button></div></div>`}
+function addCur(){const p=cur;cart.push({p,s:st.s,n:st.n,q:st.q,card:st.card,sum:price()});upd();closeAll()}
+function upd(){const n=cart.length,s=cart.reduce((a,c)=>a+c.sum,0);$('cc').textContent=n;$('bq').textContent=n+(n==1?' букет':n<5?' букета':' букетов');$('bs').textContent=R(s);$('bar').classList.toggle('on',n>0)}
+let ck={d:1,tm:'14:00–16:00',dl:1,anon:0,photo:1,addr:'',name:'',ph:'',rn:'',rph:''};
+function openCart(pre){if(pre)Object.assign(ck,pre);renderCart();show()}
+const DEL=350;
+function desc(c){return c.p.pc?c.n+' шт':'размер '+S[c.s][0]+(c.q>1?' × '+c.q:'')}
+function renderCart(){const s=cart.reduce((a,c)=>a+c.sum,0),del=ck.dl?DEL:0;
+ $('sheet').innerHTML=`<div class="grab"></div><div class="sb"><div style="display:flex;justify-content:space-between;align-items:center"><h3>Ваш заказ</h3><button class="x" style="position:static;background:#fff" onclick="closeAll()">✕</button></div>
+ <div style="margin-top:12px">${cart.length?cart.map(c=>`<div class="ci"><div class="im" style="background-image:url(img/${c.p.img}.jpg)"></div><div><b>${c.p.n}</b><span>${desc(c)}${c.card?' · открытка «'+c.card+'»':''}</span></div><div class="p">${R(c.sum)}</div></div>`).join(''):'<p class="hint">Корзина пуста</p>'}</div>
+ <div class="lbl">Когда доставить</div><div class="days">${DAYS.map((d,i)=>`<button class="day ${ck.d==i?'on':''}" onclick="ck.d=${i};renderCart()"><small>${d[1]}</small>${d[0]}</button>`).join('')}</div>
+ <div class="lbl">Время</div><div class="opts">${['10:00–12:00','12:00–14:00','14:00–16:00','16:00–18:00','18:00–20:00'].map(t=>`<button class="opt ${ck.tm==t?'on':''}" onclick="ck.tm='${t}';renderCart()">${t}</button>`).join('')}</div>
+ <div class="lbl">Получение</div><div class="two"><button class="opt ${ck.dl?'on':''}" onclick="ck.dl=1;renderCart()">Доставка<small>по Анапе, ${R(DEL)}</small></button><button class="opt ${!ck.dl?'on':''}" onclick="ck.dl=0;renderCart()">Самовывоз<small>Терская ул., 54</small></button></div>
+ ${ck.dl?`<div style="display:grid;gap:8px;margin-top:8px"><input class="inp" placeholder="Адрес доставки" value="${ck.addr}" oninput="ck.addr=this.value"><div class="two"><input class="inp" placeholder="Имя получателя" value="${ck.rn}" oninput="ck.rn=this.value"><input class="inp" placeholder="Телефон получателя" value="${ck.rph}" oninput="ck.rph=this.value"></div></div>
+ <button class="chk ${ck.anon?'on':''}" onclick="ck.anon=1-ck.anon;renderCart()"><i>✓</i><span>Анонимно<small>не говорить получателю, от кого цветы</small></span></button>`:''}
+ <button class="chk ${ck.photo?'on':''}" onclick="ck.photo=1-ck.photo;renderCart()"><i>✓</i><span>Прислать фото букета<small>перед отправкой, в Telegram или WhatsApp</small></span></button>
+ <div class="lbl">Ваши контакты</div><div class="two"><input class="inp" placeholder="Имя" value="${ck.name}" oninput="ck.name=this.value"><input class="inp" placeholder="+7 (___) ___-__-__" value="${ck.ph}" oninput="ck.ph=this.value"></div>
+ <div class="sum"><div><span>Букеты</span><span>${R(s)}</span></div>${del?`<div><span>Доставка</span><span>${R(del)}</span></div>`:''}<div class="t"><span>Итого</span><span>${R(s+del)}</span></div></div>
+ <button class="go pk" style="width:100%;margin-top:12px" onclick="done()"><span>Оформить заказ</span><span>→</span></button>
+ <div class="hint" style="text-align:center">Оплата картой онлайн или переводом после подтверждения флористом</div></div>`}
+function done(){if(!cart.length)return;const s=cart.reduce((a,c)=>a+c.sum,0)+(ck.dl?DEL:0),d=DAYS[ck.d];
+ $('sheet').innerHTML=`<div class="grab"></div><div class="sb"><div class="ok"><div class="c">✓</div><h3>Заказ принят!</h3><p>Флорист подтвердит заказ в течение 15 минут.<br>${d[2]}, ${ck.tm} · ${ck.dl?'доставка':'самовывоз, Терская 54'}</p></div>
+ <div class="lbl" style="text-align:center">А так заказ приходит вам в Telegram</div>
+ <div class="tgn"><div class="hd"><div class="av">🌸</div><div><b style="color:#fff;font-size:13.5px">Цветочная лавка · заказы</b><br>бот</div></div>
+ <div class="msg">💐 <b>Новый заказ №214</b><br>${cart.map(c=>'• '+c.p.n.replace(/«|»/g,'')+', '+desc(c)).join('<br>')}${cart.filter(c=>c.card).map(c=>'<br>💌 Открытка: «'+c.card+'»').join('')}<br><br>📅 <b>${d[2]} (${d[1]}), ${ck.tm}</b><br>📍 ${ck.dl?'Доставка: '+(ck.addr||'адрес не указан'):'Самовывоз, Терская 54'}${ck.dl?'<br>🎁 Получатель: '+(ck.rn||'—')+(ck.rph?', '+ck.rph:'')+(ck.anon?' · <b>анонимно</b>':''):''}${ck.photo?'<br>📸 Прислать фото перед отправкой':''}<br>👤 ${ck.name||'Клиент'}, ${ck.ph||'+7 900 000-00-00'}<br>💰 <b>${R(s)}</b></div>
+ <div class="bt"><span>✅ Подтвердить</span><span>✍️ Написать клиенту</span></div></div>
+ <button class="go" style="width:100%;margin-top:14px;justify-content:center" onclick="cart=[];upd();closeAll()">Готово</button></div>`;show()}
+function show(){$('ov').classList.add('on');$('sheet').classList.add('on');$('sheet').scrollTop=0}
+function closeAll(){$('ov').classList.remove('on');$('sheet').classList.remove('on')}
+(function(){const h=location.hash.slice(1);if(!h)return;
+ const fill=()=>{cart=[{p:P[0],s:1,n:15,q:1,card:'С Новым годом, мама! 🎄',sum:5500},{p:P[4],s:0,n:15,q:1,card:'',sum:2850}];upd()};
+ document.querySelectorAll('.sheet,.ov').forEach(e=>e.style.transition='none');
+ if(h=='item'){openItem('wi',{s:1,card:'С Новым годом, мама! 🎄'})}
+ if(h=='cart'){fill();openCart({d:1,tm:'14:00–16:00',dl:1,anon:0,photo:1,addr:'ул. Крымская, 120, кв. 15',name:'Андрей',ph:'+7 918 123-45-67',rn:'Ольга',rph:'+7 918 765-43-21'})}
+ if(h=='done'){fill();ck={d:1,tm:'14:00–16:00',dl:1,anon:0,photo:1,addr:'ул. Крымская, 120, кв. 15',name:'Андрей',ph:'+7 918 123-45-67',rn:'Ольга',rph:'+7 918 765-43-21'};done()}
+ if(h=='bar'){fill()}
+})();
+</script>
+</body>
+</html>
