@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Квиз для корпоратива — готовая игра под вашу команду</title>
+<meta name="description" content="Квиз-презентация для корпоратива и праздника: вопросы про вашу компанию, таймер и музыка внутри. Демо можно сыграть прямо на странице.">
+<meta property="og:title" content="Квиз для корпоратива — готовая игра под вашу команду">
+<meta property="og:description" content="Вопросы про вашу компанию и коллег, таймер и музыка внутри. Сыграйте в демо прямо на странице.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111318;--ink2:#4b5160;--mute:#8b91a0;--bg:#f6f5f2;--line:#e4e2dc;--a:#5b3df5;--b:#ff5a1f;
+  --night:#0d1430;--night2:#16204a;--gold:#ffc94a;--gold2:#ff9f1c;--ice:#dfe8ff;--ok:#2ecc8f;--bad:#ff5d73}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Unbounded,sans-serif;letter-spacing:-.02em;line-height:1.08}
+header{padding:28px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.me{display:flex;align-items:center;gap:12px;font-weight:700}
+.me i{width:40px;height:40px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 18px Unbounded;font-style:normal}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:14px;font-weight:600;transition:.18s}
+.btn-dark{background:var(--ink);color:#fff}.btn-dark:hover{transform:translateY(-2px)}
+.btn-line{border:1.5px solid var(--line);background:#fff}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.hero{padding:30px 0 40px}
+.hero h1{font-size:58px;max-width:920px;margin-bottom:22px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:19px;color:var(--ink2);max-width:680px;margin-bottom:30px}
+section{padding:60px 0}
+.lbl{font:600 13px Inter;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:16px}
+section h2{font-size:38px;margin-bottom:30px}
+
+/* ---------- player ---------- */
+.player{background:var(--night);border-radius:28px;padding:18px;box-shadow:0 40px 80px -40px rgba(13,20,48,.7)}
+.stage{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:radial-gradient(120% 90% at 80% 10%,#26357a 0%,var(--night2) 45%,var(--night) 100%);color:#fff;font-size:calc(var(--w,1000px)/52);user-select:none;-webkit-user-select:none}
+.stage:fullscreen{border-radius:0;aspect-ratio:auto;width:100vw;height:100vh}
+.snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.55}
+.slide{position:absolute;inset:0;padding:3.2em 4em 5.4em;display:flex;flex-direction:column;justify-content:center;opacity:0;visibility:hidden;transform:translateY(1.2em) scale(.985);transition:opacity .45s ease,transform .55s cubic-bezier(.2,.8,.2,1),visibility 0s .45s}
+.slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .45s ease,transform .55s cubic-bezier(.2,.8,.2,1)}
+.chip{display:inline-flex;align-items:center;gap:.5em;font:600 .72em Inter;letter-spacing:.08em;text-transform:uppercase;padding:.45em 1em;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:var(--ice)}
+.chips{display:flex;gap:.6em;flex-wrap:wrap;position:absolute;top:2.2em;left:4em}
+.gold{background:linear-gradient(95deg,var(--gold),var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.s-cover h3{font:800 4.6em/0.95 Unbounded;letter-spacing:-.03em;margin:.3em 0 .3em}
+.s-cover p{font-size:1.25em;color:var(--ice);max-width:24em}
+.orn{position:absolute;right:3.5em;top:50%;transform:translateY(-50%);width:15em;height:15em}
+.orn .ball{position:absolute;border-radius:50%;box-shadow:inset -1em -1.2em 2em rgba(0,0,0,.35),inset .6em .6em 1.4em rgba(255,255,255,.35)}
+.orn .b1{width:9em;height:9em;right:2em;top:3.5em;background:radial-gradient(circle at 35% 30%,#ffe7a3,var(--gold2) 60%,#b85d00)}
+.orn .b2{width:5.2em;height:5.2em;right:10.5em;top:1em;background:radial-gradient(circle at 35% 30%,#a8b8ff,#4a5fe0 60%,#1d2a85)}
+.orn .b3{width:4em;height:4em;right:.5em;top:12.5em;background:radial-gradient(circle at 35% 30%,#ffb3c0,var(--bad) 60%,#8a1830)}
+.orn .str{position:absolute;width:2px;background:rgba(255,255,255,.35);top:-4em}
+.orn .ball{animation:sway 4s ease-in-out infinite;transform-origin:50% -4em}
+.orn .b2{animation-delay:-1.3s}.orn .b3{animation-delay:-2.4s}
+@keyframes sway{50%{transform:rotate(5deg)}}
+.rules{display:grid;grid-template-columns:1fr 1fr;gap:1em;margin-top:1.4em;max-width:36em}
+.rule{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:1em;padding:1em 1.2em;display:flex;gap:.9em;align-items:center}
+.rule i{font-style:normal;font-size:1.7em}
+.rule b{display:block;font:700 1.15em Unbounded}
+.rule span{color:var(--ice);font-size:.85em}
+.s-rules h3,.s-round h3{font:800 3.2em/1 Unbounded}
+.s-round{align-items:flex-start}
+.s-round .num{font:800 11em/0.8 Unbounded;position:absolute;right:.35em;bottom:.05em;color:rgba(255,255,255,.06)}
+.s-round h3{font-size:4.2em;margin:.3em 0 .3em;max-width:9em}
+.s-round p{font-size:1.15em;color:var(--ice);max-width:26em}
+.s-q{justify-content:flex-start;padding-top:5em;padding-bottom:5.6em}
+.qgrid{display:grid;grid-template-columns:1.45fr .85fr;gap:2.2em;align-items:start;height:100%}
+.qgrid.solo{grid-template-columns:1fr}
+.q{font:700 1.6em/1.15 Unbounded;margin-bottom:.8em}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:.6em}
+.opt{display:flex;align-items:center;gap:.8em;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:.9em;padding:.65em .9em;font-weight:600;font-size:1.05em;text-align:left;transition:background .25s,border-color .25s,transform .25s,opacity .3s}
+.opt:hover{background:rgba(255,255,255,.14)}
+.opt b{width:1.8em;height:1.8em;flex:none;border-radius:.5em;display:grid;place-items:center;background:var(--gold);color:var(--night);font:800 .9em Unbounded}
+.opt.pick{border-color:var(--gold);background:rgba(255,201,74,.16)}
+.revealed .opt{opacity:.38}
+.revealed .opt.right{opacity:1;background:rgba(46,204,143,.2);border-color:var(--ok);transform:scale(1.02)}
+.revealed .opt.right b{background:var(--ok);color:#fff}
+.revealed .opt.pick:not(.right){opacity:.7;border-color:var(--bad);background:rgba(255,93,115,.15)}
+.fact{margin-top:.8em;background:rgba(255,255,255,.95);color:var(--night);border-radius:.9em;padding:.7em 1em;font-size:.95em;font-weight:500;opacity:0;transform:translateY(.6em);transition:.4s .25s}
+.fact small{display:block;font:700 .7em Inter;letter-spacing:.1em;text-transform:uppercase;color:#5a6390;margin-bottom:.15em}
+.revealed .fact{opacity:1;transform:none}
+.pic .fact{position:absolute;left:.6em;right:.6em;bottom:.6em;margin:0;font-size:.82em;line-height:1.35;box-shadow:0 .6em 1.4em -.4em rgba(0,0,0,.5)}
+.pic.kid .fact{text-align:left}
+.revealed .pic.kid .k{opacity:.15;transition:.3s}
+.pic{position:relative;border-radius:1.2em;overflow:hidden;aspect-ratio:4/3.6;box-shadow:0 1.5em 3em -1.2em rgba(0,0,0,.6);border:.25em solid rgba(255,255,255,.9);transform:rotate(1.5deg)}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic.kid{display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(45deg,#ffe9b0 0 1.2em,#ffe1a0 1.2em 2.4em);color:#7a4a00;border-color:#fff}
+.pic.kid .ke{font-size:4.5em;line-height:1}
+.pic.kid span{display:block;font:700 .85em Inter;margin-top:.6em;padding:0 1em}
+.emoji{font-size:4em;line-height:1.05;letter-spacing:.08em;margin:0 0 .2em;text-align:center;filter:drop-shadow(0 .1em .2em rgba(0,0,0,.4))}
+.bar{position:absolute;left:4em;right:4em;bottom:1.8em;display:flex;align-items:center;gap:1em}
+.go{display:inline-flex;align-items:center;gap:.6em;padding:.7em 1.2em;border-radius:.8em;font:700 .9em Inter;background:var(--gold);color:var(--night);transition:.2s}
+.go:hover{transform:translateY(-2px)}
+.go.ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.25)}
+.go[disabled]{opacity:.35;pointer-events:none}
+.timer{position:relative;width:3.6em;height:3.6em;margin-left:auto;flex:none}
+.timer svg{width:100%;height:100%;transform:rotate(-90deg)}
+.timer circle{fill:none;stroke-width:3.5}
+.timer .bg{stroke:rgba(255,255,255,.15)}
+.timer .fg{stroke:var(--gold);stroke-linecap:round;transition:stroke-dashoffset 1s linear,stroke .3s}
+.timer span{position:absolute;inset:0;display:grid;place-items:center;font:800 1.15em Unbounded}
+.timer.hot .fg{stroke:var(--bad)}
+.timer.hot span{animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.18)}}
+.s-final{align-items:center;text-align:center;background:radial-gradient(80% 80% at 50% 40%,rgba(255,201,74,.25),transparent 70%)}
+.s-final h3{font:800 4.6em/1 Unbounded;margin:.2em 0 .3em}
+.s-final p{font-size:1.2em;color:var(--ice);margin-bottom:1.4em}
+.score{font:800 1.4em Unbounded;margin-bottom:.4em}
+.cup{font-size:4.5em;line-height:1;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-.15em) rotate(-4deg)}}
+.ctrl{display:flex;align-items:center;gap:12px;padding:16px 4px 2px;color:#c7cde6}
+.ctrl button{width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.08);display:grid;place-items:center;font-size:18px;color:#fff;transition:.18s}
+.ctrl button:hover{background:rgba(255,255,255,.18)}
+.dots{display:flex;gap:6px;flex:1;justify-content:center;flex-wrap:wrap}
+.dots i{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.22);transition:.3s}
+.dots i.on{width:26px;background:var(--gold)}
+.hint{font-size:13px;color:#8d96bd;text-align:center;padding-top:8px}
+
+
+/* portrait (phones) */
+.stage.port{aspect-ratio:4/5;font-size:calc(var(--w,400px)/25)}
+.port .slide{padding:2.6em 1.5em 4.8em}
+.port .chips{top:1.3em;left:1.5em}
+.port .bar{left:1.5em;right:1.5em;bottom:1.3em;gap:.6em}
+.port .s-q{padding-top:3.9em;padding-bottom:4.8em}
+.port .qgrid{grid-template-columns:1fr;gap:.9em;height:auto}
+.port .pic{order:-1;aspect-ratio:auto;height:8.6em;transform:none;border-width:.18em}
+.port .pic.kid .ke{font-size:3em}
+.port .q{font-size:1.25em;margin-bottom:.6em}
+.port .opt{font-size:.92em;padding:.55em .6em;gap:.5em}
+.port .fact{font-size:.85em}
+.port .pic .fact{font-size:.78em}
+.port .emoji{font-size:3.4em;margin:.2em 0 .3em}
+.port .s-cover h3{font-size:3.3em}
+.port .s-cover p{font-size:1.05em}
+.port .orn{right:-1.5em;top:2.5em;transform:scale(.55);transform-origin:top right}
+.port .s-rules h3{font-size:2.4em}
+.port .rules{grid-template-columns:1fr;gap:.6em;margin-top:1em}
+.port .rule{padding:.7em 1em}
+.port .s-round h3{font-size:2.6em}
+.port .s-round .num{font-size:8em}
+.port .s-final h3{font-size:2.8em}
+.port .s-final .row{flex-direction:column;align-items:center}
+.port .go{font-size:.95em;padding:.7em 1em}
+.port .timer{width:3.2em;height:3.2em}
+/* ---------- content ---------- */
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.f{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.f i{font-style:normal;font-size:28px;display:block;margin-bottom:12px}
+.f h3{font-size:17px;margin-bottom:8px}
+.f p{color:var(--ink2);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:10px}
+.tags span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:10px 18px;font-weight:600}
+.pro{background:var(--night);color:#fff;border-radius:28px;padding:44px;display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.pro h2{color:#fff;margin-bottom:14px}
+.pro p{color:#c7cde6;margin-bottom:14px}
+.pro ul{list-style:none;display:grid;gap:10px}
+.pro li{background:var(--night2);border-radius:14px;padding:13px 16px;color:#e6e8ee}
+.pro li b{color:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.st{border-top:2px solid var(--ink);padding-top:16px}
+.st b{font:800 14px Unbounded;color:var(--b)}
+.st h3{font-size:16px;margin:8px 0 6px}
+.st p{color:var(--ink2);font-size:14px}
+.cta{background:linear-gradient(120deg,var(--night) 0%,#2a3a9a 55%,var(--gold2) 130%);color:#fff;border-radius:28px;padding:48px;text-align:center}
+.cta h2{color:#fff;margin-bottom:12px}
+.cta p{opacity:.9;margin-bottom:24px;max-width:620px;margin-left:auto;margin-right:auto}
+.cta .btn{background:var(--gold);color:var(--night)}
+footer{padding:40px 0;color:var(--mute);font-size:14px;text-align:center}
+footer p+p{margin-top:8px;font-size:12px}
+@media (max-width:860px){
+  .hero h1{font-size:34px}
+  .hero p{font-size:17px}
+  section h2{font-size:27px}
+  .feat,.pro,.steps{grid-template-columns:1fr}
+  .pro,.cta{padding:28px 20px}
+  .wrap{padding:0 14px}
+  .player{padding:8px;border-radius:18px}
+  .stage{border-radius:12px}
+  header .btn span{display:none}
+  .hide-m{display:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="me" href="../"><i>Г</i>Георгий</a><div class="row"><a class="btn btn-line hide-m" href="../">Все работы</a><a class="btn btn-dark" href="https://t.me/bigboymeow" target="_blank" rel="noopener">Написать<span> в Telegram</span></a></div></div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>Квиз для корпоратива — <em>готовая игра</em> под вашу команду</h1>
+  <p>Презентация для PowerPoint или Keynote: вопросы про вашу компанию и коллег, фото, таймер и музыка уже внутри. Ведущему остаётся нажимать «дальше» — а команды спорят, смеются и болеют за своих.</p>
+  <div class="row"><a class="btn btn-dark" href="#demo">Сыграть в демо ↓</a><a class="btn btn-line" href="https://t.me/bigboymeow" target="_blank" rel="noopener">Обсудить квиз</a></div>
+</div></div>
+
+<section id="demo" style="padding-top:10px"><div class="wrap">
+  <div class="player">
+    <div class="stage" id="stage" tabindex="0" aria-label="Демо квиза">
+      <canvas class="snow" id="snow"></canvas>
+
+      <div class="slide s-cover on">
+        <div><span class="chip">✦ демо · новогодний квиз</span></div>
+        <h3>Квиз<br><span class="gold">нашей команды</span></h3>
+        <p>Три коротких раунда: разминка, кино по эмодзи и вопрос про коллег.</p>
+        <div class="orn"><div class="ball b1"></div><div class="ball b2"></div><div class="ball b3"></div></div>
+        <div class="bar"><button class="go" data-next>Начать игру →</button></div>
+      </div>
+
+      <div class="slide s-rules">
+        <h3>Правила</h3>
+        <div class="rules">
+          <div class="rule"><i>🎯</i><div><b>5 раундов</b><span>по 10 вопросов (в демо — 3)</span></div></div>
+          <div class="rule"><i>⏱️</i><div><b>30 секунд</b><span>на ответ (в демо — 15)</span></div></div>
+          <div class="rule"><i>🏆</i><div><b>1 балл</b><span>за верный ответ</span></div></div>
+          <div class="rule"><i>☕</i><div><b>Перерывы</b><span>после 2-го и 4-го раунда</span></div></div>
+        </div>
+        <div class="bar"><button class="go" data-next>Поехали →</button></div>
+      </div>
+
+      <div class="slide s-round"><div class="num">1</div>
+        <span class="chip">раунд 1 из 3</span><h3>Новогодняя <span class="gold">разминка</span></h3><p>Вопросы с фото. Нажмите вариант, запустите таймер и откройте ответ.</p>
+        <div class="bar"><button class="go" data-next>К вопросам →</button></div>
+      </div>
+
+      <div class="slide s-q" data-a="0" data-fact="Проект «Великий Устюг — родина Деда Мороза» стартовал в 1998 году — с тех пор туда едут со всей страны.">
+        <div class="chips"><span class="chip">разминка</span><span class="chip">вопрос 1</span></div>
+        <div class="qgrid"><div>
+          <div class="q">Какой город называют родиной Деда Мороза?</div>
+          <div class="opts"><button class="opt"><b>А</b>Великий Устюг</button><button class="opt"><b>Б</b>Архангельск</button><button class="opt"><b>В</b>Мурманск</button><button class="opt"><b>Г</b>Вологда</button></div>
+          
+        </div><div class="pic"><img src="img/ustyug.jpg" alt="Город зимой" loading="lazy"><div class="fact"><small>а вы знали?</small><span></span></div></div></div>
+        <div class="bar"><button class="go ghost" data-timer>▶ Таймер</button><button class="go" data-reveal>Показать ответ</button><div class="timer"><svg viewBox="0 0 40 40"><circle class="bg" cx="20" cy="20" r="17"/><circle class="fg" cx="20" cy="20" r="17"/></svg><span>15</span></div></div>
+      </div>
+
+      <div class="slide s-q" data-a="0" data-fact="Это Казанский кремль с мечетью Кул-Шариф. С 2000 года он в списке всемирного наследия ЮНЕСКО.">
+        <div class="chips"><span class="chip">разминка</span><span class="chip">вопрос 2</span></div>
+        <div class="qgrid"><div>
+          <div class="q">Что за город на фото?</div>
+          <div class="opts"><button class="opt"><b>А</b>Казань</button><button class="opt"><b>Б</b>Уфа</button><button class="opt"><b>В</b>Астрахань</button><button class="opt"><b>Г</b>Нижний Новгород</button></div>
+          
+        </div><div class="pic"><img src="img/kazan.jpg" alt="Кремль и мечеть" loading="lazy"><div class="fact"><small>а вы знали?</small><span></span></div></div></div>
+        <div class="bar"><button class="go ghost" data-timer>▶ Таймер</button><button class="go" data-reveal>Показать ответ</button><div class="timer"><svg viewBox="0 0 40 40"><circle class="bg" cx="20" cy="20" r="17"/><circle class="fg" cx="20" cy="20" r="17"/></svg><span>15</span></div></div>
+      </div>
+
+      <div class="slide s-round"><div class="num">2</div>
+        <span class="chip">раунд 2 из 3</span><h3>Кино <span class="gold">по эмодзи</span></h3><p>Угадайте фильм по трём-четырём картинкам. Самый шумный раунд вечера.</p>
+        <div class="bar"><button class="go" data-next>К вопросам →</button></div>
+      </div>
+
+      <div class="slide s-q" data-a="2" data-fact="«Титаник» (1997) получил 11 «Оскаров» — столько же только у «Бен-Гура» и третьего «Властелина колец».">
+        <div class="chips"><span class="chip">кино по эмодзи</span><span class="chip">вопрос 3</span></div>
+        <div class="qgrid solo"><div>
+          <div class="emoji">🧊🚢💔</div>
+          <div class="opts"><button class="opt"><b>А</b>Пираты Карибского моря</button><button class="opt"><b>Б</b>Челюсти</button><button class="opt"><b>В</b>Титаник</button><button class="opt"><b>Г</b>Аватар</button></div>
+          <div class="fact"><small>а вы знали?</small><span></span></div>
+        </div></div>
+        <div class="bar"><button class="go ghost" data-timer>▶ Таймер</button><button class="go" data-reveal>Показать ответ</button><div class="timer"><svg viewBox="0 0 40 40"><circle class="bg" cx="20" cy="20" r="17"/><circle class="fg" cx="20" cy="20" r="17"/></svg><span>15</span></div></div>
+      </div>
+
+      <div class="slide s-q" data-a="1" data-fact="«Один дома» вышел в 1990 году и стал одним из главных новогодних фильмов на ТВ.">
+        <div class="chips"><span class="chip">кино по эмодзи</span><span class="chip">вопрос 4</span></div>
+        <div class="qgrid solo"><div>
+          <div class="emoji">🏠👦🎄✈️</div>
+          <div class="opts"><button class="opt"><b>А</b>Ёлки</button><button class="opt"><b>Б</b>Один дома</button><button class="opt"><b>В</b>Ирония судьбы</button><button class="opt"><b>Г</b>Гринч</button></div>
+          <div class="fact"><small>а вы знали?</small><span></span></div>
+        </div></div>
+        <div class="bar"><button class="go ghost" data-timer>▶ Таймер</button><button class="go" data-reveal>Показать ответ</button><div class="timer"><svg viewBox="0 0 40 40"><circle class="bg" cx="20" cy="20" r="17"/><circle class="fg" cx="20" cy="20" r="17"/></svg><span>15</span></div></div>
+      </div>
+
+      <div class="slide s-round"><div class="num">3</div>
+        <span class="chip">раунд 3 из 3</span><h3>Про <span class="gold">нашу команду</span></h3><p>Главная фишка: вопросы о вашей компании и коллегах — по вашим фактам и фото. Здесь пример с вымышленными именами.</p>
+        <div class="bar"><button class="go" data-next>К вопросу →</button></div>
+      </div>
+
+      <div class="slide s-q" data-a="1" data-fact="Это Игорь! Теперь он запускает не ракеты, а наши серверы. В вашем квизе здесь будет настоящее детское фото коллеги.">
+        <div class="chips"><span class="chip">про команду</span><span class="chip">вопрос 5</span></div>
+        <div class="qgrid"><div>
+          <div class="q">Кто из коллег в детстве мечтал стать космонавтом?</div>
+          <div class="opts"><button class="opt"><b>А</b>Марина, бухгалтерия</button><button class="opt"><b>Б</b>Игорь, IT-отдел</button><button class="opt"><b>В</b>Ольга, HR</button><button class="opt"><b>Г</b>Сергей, продажи</button></div>
+          
+        </div><div class="pic kid"><div class="k"><div class="ke">👦🚀</div><span>здесь — детское фото коллеги</span></div><div class="fact"><small>ответ</small><span></span></div></div></div>
+        <div class="bar"><button class="go ghost" data-timer>▶ Таймер</button><button class="go" data-reveal>Показать ответ</button><div class="timer"><svg viewBox="0 0 40 40"><circle class="bg" cx="20" cy="20" r="17"/><circle class="fg" cx="20" cy="20" r="17"/></svg><span>15</span></div></div>
+      </div>
+
+      <div class="slide s-final">
+        <div class="cup">🏆</div>
+        <h3>Спасибо <span class="gold">за игру!</span></h3>
+        <div class="score" id="score"></div>
+        <p>Такой квиз — с вашими вопросами, фото и в стиле вашей компании</p>
+        <div class="row" style="justify-content:center"><a class="go" href="https://t.me/bigboymeow" target="_blank" rel="noopener">Хочу такой квиз →</a><button class="go ghost" data-restart>Сыграть ещё раз</button></div>
+      </div>
+    </div>
+    <div class="ctrl"><button id="prev" aria-label="Назад">←</button><div class="dots" id="dots"></div><button id="fs" aria-label="На весь экран">⛶</button><button id="next" aria-label="Дальше">→</button></div>
+    <div class="hint">Стрелки или пробел — листать · в настоящем квизе ведущий просто нажимает «дальше»</div>
+  </div>
+</div></section>
+
+<section style="padding-top:20px"><div class="wrap">
+  <div class="lbl">Что внутри</div><h2>Всё готово к игре</h2>
+  <div class="feat">
+    <div class="f"><i>🏢</i><h3>Вопросы про вашу компанию</h3><p>История, традиции, коллеги, детские фото, «угадай, чей стол». Это то, что не найти в готовых квизах.</p></div>
+    <div class="f"><i>⏱️</i><h3>Таймер и музыка внутри</h3><p>Отсчёт с музыкой запускается сам, фоновая музыка на заставках. Ведущему не нужно ничего включать отдельно.</p></div>
+    <div class="f"><i>🎤</i><h3>Шпаргалка ведущему</h3><p>Правильный ответ и интересный факт — в заметках к каждому слайду. Вести сможет любой сотрудник.</p></div>
+    <div class="f"><i>📸</i><h3>Фото, кино, музыка</h3><p>Раунды на любой вкус: эрудиция, кино по эмодзи, угадай мелодию, фото-вопросы, раунд-сюрприз.</p></div>
+    <div class="f"><i>🎨</i><h3>В вашем стиле</h3><p>Цвета, шрифты и логотип компании или тема праздника — новогодняя, морская, космос, что угодно.</p></div>
+    <div class="f"><i>✍️</i><h3>Правки до результата</h3><p>Присылаю вопросы на согласование, потом готовую презентацию. Меняем, пока не понравится.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="lbl">Поводы</div><h2>Для каких праздников</h2>
+  <div class="tags"><span>🎄 Новый год</span><span>🎖️ 23 Февраля</span><span>🌷 8 Марта</span><span>🎂 День рождения компании</span><span>🤝 Тимбилдинг</span><span>👋 Онбординг новичков</span><span>🎉 День рождения, свадьба</span></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="pro">
+  <div><div class="lbl" style="color:#8d96bd">Ведущим и ивент-агентствам</div><h2>Квизы под ваших клиентов</h2>
+  <p>Вы ведёте мероприятие — я готовлю квиз под каждого заказчика: его факты, фото и фирменный стиль.</p><p>Без моего имени на слайдах: для клиента это ваш продукт.</p>
+  <a class="btn" style="background:var(--gold);color:var(--night)" href="https://t.me/bigboymeow" target="_blank" rel="noopener">Обсудить сотрудничество →</a></div>
+  <ul><li><b>2–3 дня</b> на квиз с вопросами про компанию</li><li><b>5 раундов</b> по 10 вопросов или любой ваш формат</li><li><b>Срочно к празднику</b> — пишите заранее, перед 23 Февраля и 8 Марта очередь</li></ul>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="lbl">Как работаю</div><h2>От брифа до игры — 2–3 дня</h2>
+  <div class="steps">
+    <div class="st"><b>01</b><h3>Бриф</h3><p>Повод, число людей, факты о компании и фото коллег — всё в переписке.</p></div>
+    <div class="st"><b>02</b><h3>Вопросы</h3><p>Собираю вопросы и присылаю на согласование.</p></div>
+    <div class="st"><b>03</b><h3>Презентация</h3><p>Дизайн, фото, таймер, музыка, шпаргалка ведущему.</p></div>
+    <div class="st"><b>04</b><h3>Проверка</h3><p>Вы листаете у себя — я вношу правки. Предоплата 50%, чек самозанятого.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="cta">
+  <h2>Напишите повод и дату</h2><p>Цена — по объёму: сколько раундов, нужны ли свои фото, видео и музыкальный раунд. Расскажите, для кого квиз и сколько будет людей — в тот же день пришлю план раундов и точную цену.</p>
+  <div class="row" style="justify-content:center"><a class="btn" href="https://t.me/bigboymeow" target="_blank" rel="noopener">Обсудить квиз в Telegram</a></div>
+</div></div></section>
+
+<footer><p>Георгий · квизы, сайты и Telegram-боты · <a href="https://t.me/bigboymeow">@bigboymeow</a> · <a href="../">все работы</a></p>
+<p>Демо-квиз: названия и коллеги вымышлены. Фото: Wikimedia Commons — Артур Пиражкаф, «Великий Устюг» (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ru">CC BY-SA 4.0</a>); Айрат Хайруллин, «Kazan Kremlin» (<a href="https://creativecommons.org/licenses/by/3.0/deed.ru">CC BY 3.0</a>).</p></footer>
+
+<script>
+(function(){
+const stage=document.getElementById('stage'),slides=[...stage.querySelectorAll('.slide')],dots=document.getElementById('dots');
+let cur=0,score=0,answered=0,tm=null,ac=null;
+const T=15,C=2*Math.PI*17;
+slides.forEach((s,i)=>{const d=document.createElement('i');if(!i)d.className='on';dots.appendChild(d);
+  if(s.classList.contains('s-q')){s.querySelector('.fact span').textContent=s.dataset.fact;const fg=s.querySelector('.fg');fg.style.strokeDasharray=C;fg.style.strokeDashoffset=0;}});
+new ResizeObserver(()=>{stage.classList.toggle('port',!document.fullscreenElement&&stage.parentElement.clientWidth<620);stage.style.setProperty('--w',stage.clientWidth+'px');}).observe(stage.parentElement);
+function beep(f,d,v){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=f;o.type='sine';g.gain.setValueAtTime(v||.08,ac.currentTime);g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+d);}catch(e){}}
+function stopT(){clearInterval(tm);tm=null;}
+function resetQ(s){const t=s.querySelector('.timer');if(!t)return;t.classList.remove('hot');t.querySelector('span').textContent=T;t.querySelector('.fg').style.strokeDashoffset=0;s.querySelector('[data-timer]').disabled=false;}
+function go(i){if(i<0||i>=slides.length||i===cur)return;stopT();slides[cur].classList.remove('on');cur=i;slides[cur].classList.add('on');
+  [...dots.children].forEach((d,k)=>d.classList.toggle('on',k===cur));
+  if(slides[cur].classList.contains('s-final'))document.getElementById('score').textContent=answered?`Ваш результат: ${score} из ${answered}`:'';}
+function startT(s){if(tm)return;let left=T;const t=s.querySelector('.timer'),fg=t.querySelector('.fg'),sp=t.querySelector('span');s.querySelector('[data-timer]').disabled=true;beep(880,.25,.1);
+  tm=setInterval(()=>{left--;sp.textContent=left;fg.style.strokeDashoffset=C*(1-left/T);if(left<=5){t.classList.add('hot');beep(660,.12,.06);}if(left<=0){stopT();beep(330,.7,.12);reveal(s);}},1000);}
+function reveal(s){if(s.classList.contains('revealed'))return;stopT();const a=+s.dataset.a,os=[...s.querySelectorAll('.opt')];os[a].classList.add('right');
+  const p=s.querySelector('.opt.pick');if(p){answered++;if(p===os[a]){score++;beep(1046,.35,.1);}else beep(220,.35,.08);}s.classList.add('revealed');
+  const r=s.querySelector('[data-reveal]');r.textContent='Дальше →';r.dataset.next='';delete r.dataset.reveal;}
+stage.addEventListener('click',e=>{const b=e.target.closest('button,a');if(!b)return;const s=slides[cur];
+  if(b.classList.contains('opt')){if(s.classList.contains('revealed'))return;s.querySelectorAll('.opt').forEach(o=>o.classList.remove('pick'));b.classList.add('pick');return;}
+  if('timer' in b.dataset)return startT(s);
+  if('reveal' in b.dataset)return reveal(s);
+  if('next' in b.dataset)return go(cur+1);
+  if('restart' in b.dataset){score=answered=0;slides.forEach(q=>{if(!q.classList.contains('s-q'))return;q.classList.remove('revealed');q.querySelectorAll('.opt').forEach(o=>o.classList.remove('pick','right'));const r=q.querySelector('.bar .go:not(.ghost)');r.textContent='Показать ответ';delete r.dataset.next;r.dataset.reveal='';resetQ(q);});go(0);}
+});
+document.getElementById('prev').onclick=()=>go(cur-1);
+document.getElementById('next').onclick=()=>go(cur+1);
+const fsb=document.getElementById('fs');
+if(!stage.requestFullscreen)fsb.style.display='none';else fsb.onclick=()=>document.fullscreenElement?document.exitFullscreen():stage.requestFullscreen();
+document.addEventListener('keydown',e=>{const r=stage.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+  if(e.key==='ArrowRight'||e.key==='PageDown'||(e.key===' '&&document.activeElement===stage)){e.preventDefault();go(cur+1);}if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1);}});
+let sx=null;stage.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+stage.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)go(cur+(dx<0?1:-1));sx=null;});
+// snow
+const cv=document.getElementById('snow'),cx=cv.getContext('2d');let fl=[];
+function rs(){cv.width=stage.clientWidth*devicePixelRatio;cv.height=stage.clientHeight*devicePixelRatio;fl=Array.from({length:70},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:(Math.random()*2+.6)*devicePixelRatio,v:(Math.random()*.5+.25)*devicePixelRatio,w:Math.random()*6}));}
+new ResizeObserver(rs).observe(stage);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(function loop(){cx.clearRect(0,0,cv.width,cv.height);cx.fillStyle='#fff';for(const f of fl){if(!still){f.y+=f.v;f.w+=.01;f.x+=Math.sin(f.w)*.3;if(f.y>cv.height){f.y=-5;f.x=Math.random()*cv.width;}}cx.beginPath();cx.arc(f.x,f.y,f.r,0,7);cx.fill();}requestAnimationFrame(loop);})();
+})();
+</script>
+</body>
+</html>
