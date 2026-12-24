@@ -1,0 +1,37 @@
+{
+ "hero": {
+  "artist": "CherryX",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bowling_(CherryX).jpg"
+ },
+ "cosmic": {
+  "artist": "RCraig09",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20251013_Cosmic_bowling.jpg"
+ },
+ "pins": {
+  "artist": "Phil Roeder",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bowlerama_(33628775733).jpg"
+ },
+ "shoes": {
+  "artist": "cogdogblog",
+  "lic": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:2013-365-322_A_Bit_Much_Follow_Through_(10940028683).jpg"
+ },
+ "kids": {
+  "artist": "FrogsLegs71",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_child_bowls_in_an_indoor_bowling_alley.jpg"
+ },
+ "balls": {
+  "artist": "Beercha",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bowling_alley_in_blue_02.jpg"
+ },
+ "karaoke": {
+  "artist": "Christophe95",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Karaoke_in_Nha_Trang.jpg"
+ }
+}
